@@ -205,7 +205,7 @@ details p{padding:0 0 18px}
 <section id="alumni">
  <div class="head"><h2>Alumni dan usahanya</h2><p>Kenali para pemilik usaha dan perkembangan usaha mereka.</p></div>
  <div class="alumni" id="orang"></div>
- <div class="tim" id="tim"><h3>Binaan bidang teknologi</h3><p>Mereka mengerjakan website bersama Link Productive.</p><div class="alumni" id="binaan"></div></div>
+ <div class="tim" id="tim"><h3>Anak muda binaan</h3><p>Mereka belajar usaha, promosi, dan teknologi bersama Bisapreneur Academy dan Link Productive.</p><div class="alumni" id="binaan"></div></div>
  <div class="kata">
   <h3>Kata peserta program pendampingan Link Productive, Januari–Juni 2024</h3>
   <blockquote><p>“Alhamdulillah dengan mengikuti program ini sangat banyak terbantu terutama pemasaran yang awalnya saya hanya bisa menggunakan FB &amp; WA tetapi dengan adanya teman-teman magang ini sangat terbantu.”</p><footer>Aulia Wulandari, Mie Ayam Mulya, Kota Cilegon</footer></blockquote>
@@ -295,14 +295,19 @@ const alumni=[
  ['nisa','Warung Teh Nisa','Nasi boks dan kudapan','Melayani perorangan, perusahaan, sekolah, rumah sakit, dan hotel.'],
  ['fabrownies','Fabrownies','Kue dan brownies sejak 2017','Berawal dari dapur rumahan, kini membuat brownies, kue kering, bolu, dan hampers.']];
 
-// Binaan bidang teknologi: [foto t-..., nama, bidang]
+// Anak muda binaan: [foto t-..., nama, bidang]
 const binaan=[
  ['ridwan','Muhammad Ridwan','Pengembangan web'],
  ['fauzi','Maha Agung Fauzi','Pengembangan web'],
  ['rhevan','Rhevan Hendriyeny','Pengembangan web'],
  ['kevin','Kevin Arkan Efendi','Pengembangan web'],
  ['dzaka','Dzaka Arya Putera','Pengembangan web'],
- ['darmawan','Darmawan Wibisono','Pengembangan web']];
+ ['darmawan','Darmawan Wibisono','Pengembangan web'],
+ ['fika','Sa’ida Nur Fika','Manajemen & pemasaran digital'],
+ ['assyifa','Siti Assyifa','Manajemen & pemasaran digital'],
+ ['sulis','Sulistianingsih','Manajemen & pemasaran digital'],
+ ['aulia','Aulia Syifa','Manajemen & pemasaran digital'],
+ ['reifa','Reifa Azqiyah','Manajemen & pemasaran digital']];
 
 const mentor=[
  ['gerry','Gerry Anugrah Dwiputra','Founder & CEO Link Productive'],
@@ -343,7 +348,7 @@ const galeri=[
 const $=s=>document.querySelector(s), e=t=>t.replace(/&/g,'&amp;');
 $('#daftar').innerHTML=kelas.map(k=>`<article class="kelas" id="${k.id}"><img src="foto/${k.foto}.jpg" alt="${k.alt}" loading="lazy"><div><h3>${k.nama}</h3><p>${k.isi}</p><div><h4>${k.id=='pendampingan'?'Yang dilakukan':'Yang dipelajari'}</h4><ul>${k.materi.map(m=>`<li>${m}</li>`).join('')}</ul></div><div><h4>Yang didapat</h4><p>${k.dapat}</p></div><a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin tanya jadwal dan biaya ${k.nama}."><svg><use href="#w"/></svg>Tanya jadwal dan biaya</a></div></article>`).join('');
 $('#orang').innerHTML=alumni.map(a=>`<article><img src="foto/a-${a[0]}.jpg" alt="Foto ${a[1]}" loading="lazy"><h3>${a[1]}</h3><b>${e(a[2])}</b><p>${a[3]}</p></article>`).join('');
-$('#binaan').innerHTML=binaan.map(b=>`<article><img src="foto/t-${b[0]}.jpg" alt="Foto ${b[1]}" loading="lazy"><h3>${b[1]}</h3><b>${b[2]}</b></article>`).join('');
+$('#binaan').innerHTML=binaan.map(b=>`<article><img src="foto/t-${b[0]}.jpg" alt="Foto ${b[1]}" loading="lazy"><h3>${b[1]}</h3><b>${e(b[2])}</b></article>`).join('');
 $('#foto').innerHTML=galeri.map((g,i)=>`<button data-i="${i}"${g[2]?' class="big"':''}><img src="foto/g-${g[0]}.jpg" alt="" loading="lazy"><span>${g[1]}</span></button>`).join('');
 $('#guru').innerHTML=mentor.map(m=>`<article><img src="foto/m-${m[0]}.jpg" alt="Foto ${m[1]}" loading="lazy"><div><h3>${m[1]}</h3><p>${e(m[2])}</p></div></article>`).join('');
 $('#video').innerHTML=video.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">${v[1]}</a></li>`).join('');
