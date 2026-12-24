@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bisapreneur Academy</title>
+<meta name="claude:search" content="Website Bisapreneur Academy, sekolah bisnis untuk pemula, UMKM, dan koperasi. Pengunjung dapat melihat empat kelas beserta jadwal dan biayanya, mengenal mentor, membaca kisah alumni, membuka galeri foto, membaca tanya jawab, lalu mengisi formulir singkat yang membuka WhatsApp. Tampilannya putih, hijau toska, dan oranye dengan foto kegiatan asli.">
+<meta name="description" content="Sekolah bisnis untuk pemula, UMKM, dan koperasi. Belajar sambil praktik, didampingi mentor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Bisapreneur Academy">
+<meta property="og:description" content="Sekolah bisnis untuk pemula, UMKM, dan koperasi. Belajar sambil praktik, didampingi mentor.">
+<meta property="og:url" content="https://bisapreneur.linkproductive.com/">
+<meta property="og:image" content="https://bisapreneur.linkproductive.com/thumb.jpg">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="icon" href="foto/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--teal:#006b68;--deep:#024644;--mint:#e2f4f1;--orange:#ff9a2e;--ink:#10302f;--soft:#456260;--pad:max(5vw,16px,calc((100vw - 1240px)/2))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(34px,4.3vw,56px);font-weight:800}
+h2{font-size:clamp(30px,3.4vw,44px);font-weight:800}
+h3{font-size:22px;font-weight:800}
+p{margin:0;max-width:62ch}
+section{padding:clamp(56px,7vw,100px) var(--pad)}
+.head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px)}
+
+header{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;gap:8px 28px;padding:10px var(--pad);border-bottom:1px solid #d8e8e6}
+header img{height:52px;width:auto}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;border-radius:8px}
+nav a:hover{background:var(--mint)}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:11px 22px;border-radius:12px;background:var(--orange);color:#2b1600;font-weight:800;text-decoration:none;line-height:1.25}
+.wa:hover{background:#ffad55}
+.wa svg{width:22px;height:22px;flex:none;fill:currentColor}
+header .wa{min-height:44px;padding:8px 16px;font-size:15px}
+
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);background:var(--teal);color:#fff}
+.hero>div{padding:clamp(40px,6vw,88px) clamp(24px,4vw,64px) clamp(40px,6vw,88px) var(--pad);display:grid;gap:22px;align-content:center;justify-items:start}
+.hero p{font-size:19px}
+.hero img{width:100%;height:100%;min-height:340px;max-height:660px;object-fit:cover;object-position:40% 30%;border-bottom-left-radius:clamp(60px,12vw,180px)}
+.hero small{font-size:16px;border-top:1px solid #ffffff55;padding-top:16px}
+
+.pilih{background:var(--mint);padding-block:clamp(36px,4vw,56px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 32px}
+.pilih h2{grid-column:1/-1;font-size:26px}
+.pilih a{display:grid;gap:6px;align-content:space-between;text-decoration:none;color:var(--ink);border-top:3px solid var(--teal);padding:14px 0 8px}
+.pilih b{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+
+.kelas{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:start;padding-block:clamp(32px,4vw,56px);border-top:1px solid #cfe2df}
+.kelas>img{grid-column:span 5;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:16px}
+.kelas>div{grid-column:span 7;display:grid;gap:18px;justify-items:start}
+.kelas h3{font-size:clamp(24px,2.4vw,32px)}
+.kelas h4{margin:0 0 6px;font-size:16px;color:var(--teal)}
+.kelas ul{margin:0;padding:0;list-style:none;columns:2;column-gap:32px}
+.kelas li{break-inside:avoid;padding:4px 0 4px 26px;position:relative;line-height:1.45;font-size:16px}
+.kelas li::before{content:"";position:absolute;left:4px;top:9px;width:6px;height:11px;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(42deg)}
+
+.kelas dl{margin:0;width:100%;background:var(--mint);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.kelas dt{font-size:15px;color:var(--soft)}.kelas dd{margin:0;font-weight:600;line-height:1.35}.kelas .rp{font-size:24px;font-weight:800;color:var(--teal)}
+
+.cara{background:var(--deep);color:#fff}
+.cara ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
+.cara li{background:var(--teal);border-radius:12px 12px 0 0;padding:16px;font-weight:800;font-size:18px;line-height:1.25}
+.cara li:nth-child(1){height:90px}.cara li:nth-child(2){height:122px}.cara li:nth-child(3){height:154px}.cara li:nth-child(4){height:186px}.cara li:nth-child(5){height:218px}.cara li:nth-child(6){height:250px;background:var(--orange);color:#2b1600}
+.cara dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin:40px 0 0}
+.cara dt{font-weight:800;font-size:20px}.cara dd{margin:6px 0 0}
+
+.alumni{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px}
+.alumni img{border:1px solid #d8e8e6;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:14px;background:var(--mint);margin-bottom:14px}
+.alumni h3{font-size:20px}
+.alumni b{display:block;color:var(--teal);margin:4px 0 6px;font-size:16px}
+.alumni p{font-size:16px;line-height:1.5}
+.kata{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.kata h3{grid-column:1/-1}
+blockquote{margin:0;background:var(--mint);border-radius:16px;padding:clamp(20px,3vw,34px);display:grid;gap:16px;align-content:space-between}
+blockquote p{font-size:19px}
+.kata footer{font-size:15px;color:var(--soft)}
+
+.galeri{background:var(--mint)}
+.foto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}
+.foto button{border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left;cursor:zoom-in;display:flex;flex-direction:column;gap:8px}
+.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.foto .big{grid-column:span 2;grid-row:span 2}
+.foto .big img{flex:1;aspect-ratio:auto;min-height:0;height:0}
+@media(min-width:1001px){.foto button:nth-last-child(-n+2){grid-column:span 2}.foto button:nth-last-child(-n+2) img{aspect-ratio:2/1;object-position:50% 75%}}
+.foto span{font-size:15px;line-height:1.4}
+dialog{border:0;padding:0;margin:auto;background:#fff;color:var(--ink);border-radius:14px;max-width:min(94vw,1200px);overflow:hidden}
+dialog::backdrop{background:#011f1eee}
+dialog img{max-height:74vh;max-width:100%;margin:auto}
+dialog div{display:flex;gap:8px;align-items:center;padding:12px 16px}
+dialog p{flex:1;font-size:16px;line-height:1.4}
+dialog button{min-width:44px;min-height:44px;padding:0 12px;border:1px solid #a9cbc7;border-radius:10px;background:#fff;color:var(--ink);font:600 15px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+
+.tanya{background:var(--teal);color:#fff;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,96px);align-items:center}
+.tanya .head{margin:0;justify-items:start;gap:18px}
+.tanya ol{margin:0;padding-left:24px}.tanya li{padding:7px 0 7px 6px;font-size:18px}.tanya li::marker{font-weight:800;color:#ffd09b}
+.tanya .head a{color:#fff;font-weight:800}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(20px,3vw,34px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:16px}
+input,select{width:100%;min-height:50px;padding:10px 14px;border:1px solid #7fa5a1;border-radius:10px;background:#fff;color:var(--ink);font:400 17px "Plus Jakarta Sans",sans-serif}
+input::placeholder{color:#5f7977}
+form small{font-size:14px;line-height:1.45;color:var(--soft)}
+
+.mentor{background:var(--mint)}
+#guru{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px}
+#guru article{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center}
+#guru img{width:104px;height:116px;object-fit:cover;object-position:50% 0;border-radius:14px;background:#cfe9e5}
+#guru h3{font-size:17px;letter-spacing:-.01em}#guru p{font-size:15px;line-height:1.4;margin-top:5px}
+
+.jawab{display:grid;grid-template-columns:7fr 5fr;gap:48px clamp(32px,6vw,88px)}
+.jawab h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:16px}
+details{border-top:1px solid #cfe2df}details:last-child{border-bottom:1px solid #cfe2df}
+summary{padding:16px 0;font-weight:800;font-size:18px;line-height:1.35;cursor:pointer}summary::marker{color:var(--teal)}
+details p{padding:0 0 18px}
+#video{list-style:none;margin:16px 0 0;padding:0}#video a{display:block;padding:14px 0;border-top:1px solid #cfe2df;font-weight:600;line-height:1.4}
+
+.kaki{padding:48px var(--pad) 56px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;font-size:16px}
+.kaki img{height:72px;width:auto;margin-bottom:14px}
+.kaki b{display:block;margin-bottom:6px}
+.kaki a{display:block;padding:5px 0}
+
+@media(max-width:1000px){
+ .pilih{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .alumni{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .kelas>img,.kelas>div{grid-column:1/-1}.kelas>img{aspect-ratio:16/9}
+ .kaki{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .foto{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #guru{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .foto .big img{height:auto;aspect-ratio:4/3}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:120px}
+ header{flex-wrap:wrap;padding-bottom:4px}header img{height:44px}header .wa{margin-left:auto}
+ nav{order:3;width:100%;margin:0;justify-content:space-between}nav a{padding:10px 6px}
+ .hero{grid-template-columns:minmax(0,1fr)}.hero img{order:-1;min-height:0;height:auto;aspect-ratio:5/4;border-radius:0 0 0 90px}
+ .cara ol{grid-template-columns:minmax(0,1fr);gap:8px}
+ .cara li:nth-child(n){height:auto;border-radius:10px;padding:13px 16px}
+ .cara li:nth-child(1){width:50%}.cara li:nth-child(2){width:60%}.cara li:nth-child(3){width:70%}.cara li:nth-child(4){width:80%}.cara li:nth-child(5){width:90%}
+ .cara dl,.kata,.tanya,.jawab{grid-template-columns:minmax(0,1fr)}
+ .alumni{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
+}
+@media(max-width:600px){
+ #guru{gap:24px 14px}#guru article{grid-template-columns:minmax(0,1fr);align-content:start;gap:8px}#guru img{width:100%;height:auto;aspect-ratio:1/1.05}
+ nav a{padding:10px 3px;font-size:15px}
+}
+@media(max-width:480px){.kelas dl{grid-template-columns:minmax(0,1fr)}.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="w" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.500-.7-2.500-1.400-3.400-3-.3-.4.3-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.100 1.700-.8 2.700.3 1.100.9 2 1.700 2.900 1.400 1.700 3 2.700 4.900 3.200 1.100.3 2.100.1 2.900-.6.500-.5.700-1.100.6-1.700-.1-.1-.2-.1-.4-.2Z"/></symbol></svg>
+
+<header>
+ <a href="#beranda"><img src="foto/logo.png" alt="Bisapreneur Academy"></a>
+ <nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#kelas">Kelas</a><a href="#mentor">Mentor</a><a href="#alumni">Alumni</a><a href="#galeri">Galeri</a></nav>
+ <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang kelas."><svg><use href="#w"/></svg>Tanya WhatsApp</a>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+ <div>
+  <h1>Belajar usaha sambil praktik, didampingi mentor</h1>
+  <p>Bisapreneur Academy adalah sekolah bisnis untuk pemula, pelaku UMKM, dan pengurus koperasi.</p>
+  <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang kelas."><svg><use href="#w"/></svg>Tanya lewat WhatsApp</a>
+  <small>Didanai oleh Link Productive</small>
+ </div>
+ <img src="foto/hero.jpg" alt="Dua peserta pelatihan memotret sayuran dengan ponsel dan lampu cincin">
+</section>
+
+<section class="pilih" aria-label="Pilih kelas sesuai kebutuhan">
+ <h2>Mana yang paling mirip dengan Anda?</h2>
+ <a href="#pemula">Ingin punya usaha, tetapi bingung mulai dari mana.<b>Kelas Wirausaha Pemula</b></a>
+ <a href="#umkm">Sudah berjualan, tetapi penjualan belum naik.<b>Kelas UMKM Naik Kelas</b></a>
+ <a href="#koperasi">Mengurus koperasi dan ingin anggotanya lebih aktif.<b>Akademi Koperasi Modern</b></a>
+ <a href="#inkubator">Ingin mengembangkan usaha dengan pendampingan bertahap.<b>Program Inkubator Bisnis</b></a>
+</section>
+
+<section id="kelas">
+ <div class="head"><h2>Daftar kelas</h2><p>Ada empat pilihan. Semua kelas online lewat Zoom, jadi bisa diikuti dari mana saja.</p></div>
+ <div id="daftar"></div>
+</section>
+
+<section class="cara">
+ <div class="head"><h2>Dari ide sampai usaha berkembang</h2><p>Materi disusun mengikuti urutan membangun usaha.</p></div>
+ <ol><li>Ide usaha</li><li>Produk</li><li>Merek</li><li>Promosi</li><li>Penjualan</li><li>Usaha berkembang</li></ol>
+ <dl>
+  <div><dt>Praktik langsung</dt><dd>Peserta menyusun strategi usaha dan berlatih menjual, bukan hanya mendengar teori.</dd></div>
+  <div><dt>Dibimbing mentor</dt><dd>Peserta bisa berkonsultasi dan mendapat arahan sesuai kondisi usahanya.</dd></div>
+  <div><dt>Belajar bersama</dt><dd>Peserta masuk ke komunitas belajar dan bertemu sesama pelaku usaha.</dd></div>
+ </dl>
+</section>
+
+<section class="mentor" id="mentor">
+ <div class="head"><h2>Mentor yang mendampingi</h2><p>Tim dan mentor Link Productive: pemilik usaha, praktisi industri, psikolog, dan ahli teknologi.</p></div>
+ <div id="guru"></div>
+</section>
+
+<section id="alumni">
+ <div class="head"><h2>Alumni dan usahanya</h2><p>Kenali para pemilik usaha dan perkembangan usaha mereka.</p></div>
+ <div class="alumni" id="orang"></div>
+ <div class="kata">
+  <h3>Kata peserta program pendampingan Link Productive, Januari–Juni 2024</h3>
+  <blockquote><p>“Alhamdulillah dengan mengikuti program ini sangat banyak terbantu terutama pemasaran yang awalnya saya hanya bisa menggunakan FB &amp; WA tetapi dengan adanya teman-teman magang ini sangat terbantu.”</p><footer>Aulia Wulandari, Mie Ayam Mulya, Kota Cilegon</footer></blockquote>
+  <blockquote><p>“Saya semakin dikenal, semakin maju dan ada peningkatan. Alhamdulillah setiap hari ada orderan terus semenjak ada bantuan dari media social. Kita terbantu dari Link Productive dan kakak-kakak magang juga.”</p><footer>Ega Muharomah, Githa Snack, Kota Cilegon</footer></blockquote>
+ </div>
+</section>
+
+<section class="galeri" id="galeri">
+ <div class="head"><h2>Galeri kegiatan</h2><p>Foto pelatihan dan pendampingan bersama Link Productive. Ketuk foto untuk memperbesar.</p></div>
+ <div class="foto" id="foto"></div>
+</section>
+
+<section class="jawab" id="tanya-jawab">
+ <div><h2>Sering ditanyakan</h2>
+  <details open><summary>Saya belum pernah punya usaha. Boleh ikut?</summary><p>Boleh. Kelas Wirausaha Pemula memang dibuat untuk yang mulai dari nol dan belum punya pengalaman bisnis.</p></details>
+  <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Biaya dan jadwal tertulis di setiap kelas pada bagian <a href="#kelas">Daftar kelas</a>. Konsultasi awal lewat WhatsApp gratis.</p></details>
+  <details><summary>Belajarnya online atau tatap muka?</summary><p>Online lewat Zoom. Anda cukup memakai HP atau laptop dan internet.</p></details>
+  <details><summary>Apakah dapat sertifikat?</summary><p>Ya. Keempat program memberikan sertifikat.</p></details>
+  <details><summary>Apakah hanya belajar teori?</summary><p>Tidak. Peserta berlatih membuat usaha sederhana, promosi digital, dan menjual. Ada juga simulasi kerja dan magang bisnis.</p></details>
+  <details><summary>Bisa bertanya di luar materi kelas?</summary><p>Bisa. Kelas Pemula dan UMKM punya grup konsultasi. Akademi Koperasi dan Inkubator Bisnis punya pendampingan.</p></details>
+ </div>
+ <div><h2>Belajar gratis dulu</h2><p>Video dari YouTube Link Productive.</p><ul id="video"></ul></div>
+</section>
+
+<section class="tanya" id="tanya">
+ <div class="head"><h2>Cara mendaftar</h2>
+  <ol><li>Isi formulir singkat ini.</li><li>WhatsApp terbuka dengan pesan yang sudah jadi. Tekan kirim.</li><li>Admin membalas dengan cara pembayaran.</li><li>Setelah membayar, Anda menerima tautan Zoom dan grup kelas.</li></ol>
+  <p>Ingin langsung bertanya? <a id="langsung" data-wa="Halo Bisapreneur Academy, saya ingin bertanya.">Chat admin: 0813-8298-543</a></p></div>
+ <form id="formulir">
+  <label for="nama">Nama<input id="nama" autocomplete="name" placeholder="Nama Anda"></label>
+  <label for="kota">Kota<input id="kota" autocomplete="address-level2" placeholder="Kota tempat tinggal"></label>
+  <label for="pilihan">Kelas<select id="pilihan"><option value="">Belum tahu, bantu pilihkan</option></select></label>
+  <label for="usaha">Usaha Anda sekarang<input id="usaha" placeholder="Kosongkan jika belum punya"></label>
+  <a class="wa" id="kirim"><svg><use href="#w"/></svg>Lanjut ke WhatsApp</a>
+  <small>Data ini tidak disimpan di website. Isinya hanya masuk ke pesan WhatsApp Anda.</small>
+ </form>
+</section>
+</main>
+
+<footer class="kaki">
+ <div><img src="foto/logo.png" alt="Bisapreneur Academy"><p>Sekolah bisnis koperasi dan UMKM. Didanai oleh Link Productive (PT Integrasi Produktivitas Indonesia).</p></div>
+ <div><b>Kantor Cilegon</b>BBS III Blok B3 No. 9, Kel. Ciwaduk, Kec. Cilegon, Kota Cilegon, Banten</div>
+ <div><b>Kantor Yogyakarta</b>Jl. Daradasih No. 28 A, Patangpuluhan, Yogyakarta</div>
+ <div><b>Ikuti kami</b><a href="https://www.instagram.com/bisapreneur.academy" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@bisapreneuracademy" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/channel/UCQXKnnzCR5Yf4paA5x05s7A" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkproductive.com" target="_blank" rel="noopener">linkproductive.com</a></div>
+</footer>
+
+<dialog id="besar" aria-label="Foto diperbesar"><img alt=""><div><p></p><button data-d="-1" aria-label="Foto sebelumnya">←</button><button data-d="1" aria-label="Foto berikutnya">→</button><button data-d="0">Tutup</button></div></dialog>
+
+<script>
+{
+// Ganti nomor WhatsApp di sini (format 62..., tanpa tanda +). Nomor yang tampil di bagian "Tanya" diganti di HTML.
+const NOMOR='628138298543';
+
+// Ganti mulai, waktu, lama, dan biaya di setiap kelas saat membuka angkatan baru.
+const kelas=[
+ {id:'pemula',mulai:'Sabtu, 16 Januari 2027',waktu:'Setiap Sabtu, 09.00–12.00 WIB',lama:'4 pertemuan, sampai 6 Februari',biaya:'Rp199.000',
+  nama:'Kelas Wirausaha Pemula',foto:'kelas-pemula',alt:'Peserta mempresentasikan usaha di depan layar',
+  isi:'Untuk yang ingin memulai usaha dari nol: pelajar, mahasiswa, ibu rumah tangga, karyawan, dan siapa saja yang belum pernah berbisnis.',
+  materi:['Menemukan ide usaha yang realistis','Memulai usaha dari nol','Berjualan online','Membuat konten promosi sederhana','Membangun rasa percaya diri','Mencari pelanggan pertama','Dasar membangun merek','Simulasi usaha'],
+  dapat:'Modul digital, contoh materi promosi, grup konsultasi, dan sertifikat pelatihan.'},
+ {id:'umkm',mulai:'Minggu, 17 Januari 2027',waktu:'Setiap Minggu, 09.00–12.00 WIB',lama:'4 pertemuan, sampai 7 Februari',biaya:'Rp349.000',
+  nama:'Kelas UMKM Naik Kelas',foto:'kelas-umkm',alt:'Pendamping melihat kain bersama pemilik usaha busana',
+  isi:'Untuk usaha yang sudah berjalan: kuliner, busana, kerajinan, jasa, usaha rumahan, dan penjual di marketplace.',
+  materi:['Merek dan identitas usaha','Cara meningkatkan penjualan','Marketplace dan TikTok Shop','Foto dan video produk dengan HP','Melayani pelanggan agar membeli lagi','Pembukuan sederhana','Promosi di media sosial','Mengelola usaha lebih rapi'],
+  dapat:'Contoh pembukuan, ulasan merek usaha, grup konsultasi, dan sertifikat pelatihan.'},
+ {id:'koperasi',mulai:'Sabtu, 3 April 2027',waktu:'Sabtu dan Minggu, 09.00–15.00 WIB',lama:'2 hari, sampai 4 April',biaya:'Rp600.000',
+  nama:'Akademi Koperasi Modern',foto:'kelas-koperasi',alt:'Empat orang di depan kantor Koperasi Kelurahan Merah Putih Kedaleman',
+  isi:'Untuk pengurus koperasi sekolah, desa, dan komunitas, serta BUMDes dan organisasi ekonomi masyarakat.',
+  materi:['Mengelola koperasi masa kini','Membangun unit usaha','Memakai teknologi digital','Promosi koperasi','Mengembangkan usaha anggota','Administrasi dan manajemen','Mengajak anggota lebih aktif','Menjaga usaha koperasi berlanjut'],
+  dapat:'Contoh administrasi koperasi, pendampingan, konsultasi unit usaha, dan sertifikat pelatihan.'},
+ {id:'inkubator',mulai:'Sabtu, 10 April 2027',waktu:'Setiap Sabtu, 09.00–12.00 WIB',lama:'12 pertemuan, sampai 26 Juni',biaya:'Rp1.800.000',
+  nama:'Program Inkubator Bisnis',foto:'kelas-inkubator',alt:'Peserta belajar di ruang pelatihan inkubator bisnis',
+  isi:'Untuk UMKM, usaha rintisan, wirausaha muda, dan alumni pelatihan yang ingin mengembangkan usahanya.',
+  materi:['Bimbingan mentor secara intensif','Ulasan dan evaluasi usaha','Pengembangan merek dan produk','Jaringan dan peluang pasar','Pendampingan pengembangan usaha','Temu bisnis dan kerja sama','Strategi memperbesar usaha','Pendampingan promosi'],
+  dapat:'Bimbingan bisnis, komunitas usaha, pendampingan strategi, dan sertifikat program inkubasi.'}];
+
+const alumni=[
+ ['tria','Tria Wahyuni','Warung Jajan Q&Q','Usaha rumahan yang kini bekerja sama dengan Koperasi Al Hanif.'],
+ ['meimullah','Meimullah','Dapur Sesu','Dari dapur rumahan, kini melayani katering untuk PT Surya Meiden Engineering.'],
+ ['robiatul','Robiatul Adawiyah','Rumah Ajaib','Membuat keripik ubi balut cokelat. Bekerja sama dengan Ocil Toko Oleh-Oleh Cilegon.'],
+ ['nindya','Nindya Ayu Wardani','Teman Manis','Memasok Guruguru Cafe dan Samasama Resto, hingga Rp2.800.000 per bulan.'],
+ ['lussiana','Lussiana Suwarno','Brownies Sekat Anyer','Dijual di Oleh-Olehin Cilegon dan bekerja sama dengan beberapa perusahaan, antara lain PT Indonesia Power Suralaya.'],
+ ['marwah','Marwah','Alayka Products','Menitipkan produknya untuk dijual di Ocil Toko Oleh-Oleh Cilegon.'],
+ ['cepi','Cepi Awaludin','Awal Putra Mandiri','Produknya masuk ke Toko Oci dan dipasarkan lewat Oleh2 In.'],
+ ['nining','Nining','Niengs Gabin','Membuat kue gabin untuk program MBG Krakatau Steel dan hampers di beberapa kafe.'],
+ ['rika','Rika Puspita','Renggon','Membuat rengginang khas Cilegon untuk camilan, hampers, dan oleh-oleh.'],
+ ['sri','Sri Catering','Katering sejak 1998','Melayani nasi boks, tumpeng, prasmanan, hingga pesta pernikahan.'],
+ ['nisa','Warung Teh Nisa','Nasi boks dan kudapan','Melayani perorangan, perusahaan, sekolah, rumah sakit, dan hotel.'],
+ ['fabrownies','Fabrownies','Kue dan brownies sejak 2017','Berawal dari dapur rumahan, kini membuat brownies, kue kering, bolu, dan hampers.']];
+
+const mentor=[
+ ['gerry','Gerry Anugrah Dwiputra','Founder & CEO Link Productive'],
+ ['febrianti','Febrianti Is Maimun','Business Development'],
+ ['ahmad','Ahmad Rohyuli','PPIC & Production'],
+ ['akmalia','Akmalia Natasha','Finance & Sustainability'],
+ ['irma','Irma Susanti','Buyer Executive, PT Lotte Chemical Titan Nusantara'],
+ ['ifanti','Ifanti Wisnu Wardani','CEO & Psikolog, Asoka Consulting'],
+ ['robby','Robby Januar F','Audit Internal Manager, PT Krakatau Engineering'],
+ ['arta','Arta Rusidarma Putra','Data Engineer, PT Posco ICT Indonesia'],
+ ['ansyori','Muhammad Ansyori','Full Stack Developer, PT Dans Multi Pro'],
+ ['abdul','Abdul Rohman','Founder & CEO Gelatah'],
+ ['rahmat','Rahmat Hidayat','CEO Inovative Technology'],
+ ['alif','Alif Andika Sutadi','CEO Umeds.id'],
+ ['dezan','Dezan Taruna','Founder & CEO Betukang.id'],
+ ['sahonoe','Sahonoe','Founder & CEO Jegboy.id'],
+ ['zaid','Zaid Ramadhan Hanan','COO Arsibro.id'],
+ ['zulfadli','Zulfadli','CEO Bidfish.id']];
+
+const video=[
+ ['aOBVQ7q3mU0','Dari UMKM ke Omzet Miliaran: Strategi Naik Kelas yang Realistis'],
+ ['ZT2k6TNm-cc','Mini Coaching: Pertanyaan Kritis Sebelum Memutuskan Jadi Founder'],
+ ['PpHRT2qmALs','Gagal di Awal: Kesalahan Kecil yang Sering Menghentikan Startup Baru'],
+ ['CGiI041LEIo','Bisnis Kopi Bukan Cuma Ngopi: Cara Bangun Profit Berkelanjutan']];
+
+const galeri=[
+ ['kwt','Pelatihan pemasaran produk hidroponik, Kelompok Wanita Tani Wahid Sapa, Agustus 2025',1],
+ ['serang','Inkubator Bisnis 1 Keluarga 1 Wirausaha, Kota Serang, 2026'],
+ ['roti','Praktik membuat adonan, inkubator bisnis Kota Serang, 2026'],
+ ['kemasan','Mengemas produk di Kelas Wirausaha Pemula'],
+ ['batik','Kain batik dari kunjungan Kelas UMKM Naik Kelas'],
+ ['cilegon','Pelatihan inkubator bisnis, Kota Cilegon, 2025'],
+ ['dampingi','Diskusi peserta inkubator bisnis, Kota Cilegon, 2025'],
+ ['sleman','Inkubator Bisnis UMKM Naik Kelas, Kabupaten Sleman, 2025',1],
+ ['ekspor','Pelatihan ekspor, Kota Cilegon, 2026'],
+ ['award','Link Productive UMKM Award, 2024'],
+ ['bimtek','Bimtek Penumbuhan Wirausaha, Kabupaten Sleman, April 2026'],
+ ['bnn','Pelatihan kewirausahaan bersama BNN Provinsi Banten, Maret 2026']];
+
+const $=s=>document.querySelector(s), e=t=>t.replace(/&/g,'&amp;');
+$('#daftar').innerHTML=kelas.map(k=>`<article class="kelas" id="${k.id}"><img src="foto/${k.foto}.jpg" alt="${k.alt}" loading="lazy"><div><h3>${k.nama}</h3><p>${k.isi}</p><dl><div><dt>Mulai</dt><dd>${k.mulai}</dd></div><div><dt>Waktu</dt><dd>${k.waktu}</dd></div><div><dt>Lama</dt><dd>${k.lama}</dd></div><div><dt>Biaya per orang</dt><dd class="rp">${k.biaya}</dd></div></dl><div><h4>${k.id=='inkubator'?'Yang dilakukan':'Yang dipelajari'}</h4><ul>${k.materi.map(m=>`<li>${m}</li>`).join('')}</ul></div><div><h4>Yang didapat</h4><p>${k.dapat}</p></div><a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang ${k.nama}."><svg><use href="#w"/></svg>Tanya kelas ini</a></div></article>`).join('');
+$('#orang').innerHTML=alumni.map(a=>`<article><img src="foto/a-${a[0]}.jpg" alt="Foto ${a[1]}" loading="lazy"><h3>${a[1]}</h3><b>${e(a[2])}</b><p>${a[3]}</p></article>`).join('');
+$('#foto').innerHTML=galeri.map((g,i)=>`<button data-i="${i}"${g[2]?' class="big"':''}><img src="foto/g-${g[0]}.jpg" alt="" loading="lazy"><span>${g[1]}</span></button>`).join('');
+$('#guru').innerHTML=mentor.map(m=>`<article><img src="foto/m-${m[0]}.jpg" alt="Foto ${m[1]}" loading="lazy"><div><h3>${m[1]}</h3><p>${e(m[2])}</p></div></article>`).join('');
+$('#video').innerHTML=video.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">${v[1]}</a></li>`).join('');
+$('#pilihan').insertAdjacentHTML('beforeend',kelas.map(k=>`<option>${k.nama}</option>`).join(''));
+const isi=i=>$(i).value.trim(), kirim=$('#kirim');
+const susun=()=>{const k=isi('#pilihan');kirim.dataset.wa=['Halo Bisapreneur Academy, saya ingin mendaftar.',isi('#nama')&&'Nama: '+isi('#nama'),isi('#kota')&&'Kota: '+isi('#kota'),'Kelas: '+(k||'belum tahu, mohon dibantu memilih'),'Usaha saat ini: '+(isi('#usaha')||'belum ada'),'Mohon info cara pembayarannya.'].filter(Boolean).join('\n');kirim.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(kirim.dataset.wa)}`};
+susun();$('#formulir').addEventListener('input',susun);$('#formulir').addEventListener('submit',v=>{v.preventDefault();kirim.focus()});
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(a.dataset.wa)}`;a.target='_blank';a.rel='noopener'});
+
+const d=$('#besar');let n=0;
+const buka=i=>{n=(i+galeri.length)%galeri.length;const g=galeri[n],m=d.querySelector('img');m.src=`foto/g-${g[0]}.jpg`;m.alt=g[1];d.querySelector('p').textContent=g[1];if(!d.open)d.showModal()};
+$('#foto').addEventListener('click',v=>{const b=v.target.closest('button');if(b)buka(+b.dataset.i)});
+d.addEventListener('click',v=>{if(v.target===d)return d.close();const b=v.target.closest('button');if(b)+b.dataset.d?buka(n+ +b.dataset.d):d.close()});
+d.addEventListener('keydown',v=>{if(v.key=='ArrowRight')buka(n+1);if(v.key=='ArrowLeft')buka(n-1)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
