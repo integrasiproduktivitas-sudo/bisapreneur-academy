@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Bisapreneur Academy</title>
-<meta name="claude:search" content="Website Bisapreneur Academy, sekolah bisnis untuk pemula, UMKM, dan koperasi. Pengunjung dapat melihat empat kelas beserta jadwal dan biayanya, mengenal mentor, membaca kisah alumni, membuka galeri foto, membaca tanya jawab, lalu mengisi formulir singkat yang membuka WhatsApp. Tampilannya putih, hijau toska, dan oranye dengan foto kegiatan asli.">
+<meta name="claude:search" content="Website Bisapreneur Academy, sekolah bisnis untuk pemula, UMKM, dan koperasi. Pengunjung dapat melihat empat kelas dan menanyakan jadwal serta biayanya, mengenal mentor, membaca kisah alumni, membuka galeri foto, membaca tanya jawab, lalu mengisi formulir singkat yang membuka WhatsApp. Tampilannya putih, hijau toska, dan oranye dengan foto kegiatan asli.">
 <meta name="description" content="Sekolah bisnis untuk pemula, UMKM, dan koperasi. Belajar sambil praktik, didampingi mentor.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Bisapreneur Academy">
@@ -58,9 +58,6 @@ header .wa{min-height:44px;padding:8px 16px;font-size:15px}
 .kelas ul{margin:0;padding:0;list-style:none;columns:2;column-gap:32px}
 .kelas li{break-inside:avoid;padding:4px 0 4px 26px;position:relative;line-height:1.45;font-size:16px}
 .kelas li::before{content:"";position:absolute;left:4px;top:9px;width:6px;height:11px;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(42deg)}
-
-.kelas dl{margin:0;width:100%;background:var(--mint);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
-.kelas dt{font-size:15px;color:var(--soft)}.kelas dd{margin:0;font-weight:600;line-height:1.35}.kelas .rp{font-size:24px;font-weight:800;color:var(--teal)}
 
 .cara{background:var(--deep);color:#fff}
 .cara ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
@@ -147,7 +144,7 @@ details p{padding:0 0 18px}
  #guru{gap:24px 14px}#guru article{grid-template-columns:minmax(0,1fr);align-content:start;gap:8px}#guru img{width:100%;height:auto;aspect-ratio:1/1.05}
  nav a{padding:10px 3px;font-size:15px}
 }
-@media(max-width:480px){.kelas dl{grid-template-columns:minmax(0,1fr)}.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
+@media(max-width:480px){.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -176,11 +173,11 @@ details p{padding:0 0 18px}
  <a href="#pemula">Ingin punya usaha, tetapi bingung mulai dari mana.<b>Kelas Wirausaha Pemula</b></a>
  <a href="#umkm">Sudah berjualan, tetapi penjualan belum naik.<b>Kelas UMKM Naik Kelas</b></a>
  <a href="#koperasi">Mengurus koperasi dan ingin anggotanya lebih aktif.<b>Akademi Koperasi Modern</b></a>
- <a href="#inkubator">Ingin mengembangkan usaha dengan pendampingan bertahap.<b>Program Inkubator Bisnis</b></a>
+ <a href="#pendampingan">Ingin mengembangkan usaha dengan pendampingan bertahap.<b>Kelas Pendampingan Usaha</b></a>
 </section>
 
 <section id="kelas">
- <div class="head"><h2>Daftar kelas</h2><p>Ada empat pilihan. Semua kelas online lewat Zoom, jadi bisa diikuti dari mana saja.</p></div>
+ <div class="head"><h2>Daftar kelas</h2><p>Ada empat pilihan. Semua kelas online lewat Zoom, jadi bisa diikuti dari mana saja. Untuk jadwal dan biaya, tanya admin lewat WhatsApp.</p></div>
  <div id="daftar"></div>
 </section>
 
@@ -217,18 +214,18 @@ details p{padding:0 0 18px}
 <section class="jawab" id="tanya-jawab">
  <div><h2>Sering ditanyakan</h2>
   <details open><summary>Saya belum pernah punya usaha. Boleh ikut?</summary><p>Boleh. Kelas Wirausaha Pemula memang dibuat untuk yang mulai dari nol dan belum punya pengalaman bisnis.</p></details>
-  <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Biaya dan jadwal tertulis di setiap kelas pada bagian <a href="#kelas">Daftar kelas</a>. Konsultasi awal lewat WhatsApp gratis.</p></details>
+  <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Tanya admin lewat WhatsApp untuk jadwal dan biaya terbaru. Konsultasi awal gratis.</p></details>
   <details><summary>Belajarnya online atau tatap muka?</summary><p>Online lewat Zoom. Anda cukup memakai HP atau laptop dan internet.</p></details>
   <details><summary>Apakah dapat sertifikat?</summary><p>Ya. Keempat program memberikan sertifikat.</p></details>
   <details><summary>Apakah hanya belajar teori?</summary><p>Tidak. Peserta berlatih membuat usaha sederhana, promosi digital, dan menjual. Ada juga simulasi kerja dan magang bisnis.</p></details>
-  <details><summary>Bisa bertanya di luar materi kelas?</summary><p>Bisa. Kelas Pemula dan UMKM punya grup konsultasi. Akademi Koperasi dan Inkubator Bisnis punya pendampingan.</p></details>
+  <details><summary>Bisa bertanya di luar materi kelas?</summary><p>Bisa. Kelas Pemula dan UMKM punya grup konsultasi. Akademi Koperasi dan Kelas Pendampingan Usaha punya pendampingan.</p></details>
  </div>
  <div><h2>Belajar gratis dulu</h2><p>Video dari YouTube Link Productive.</p><ul id="video"></ul></div>
 </section>
 
 <section class="tanya" id="tanya">
  <div class="head"><h2>Cara mendaftar</h2>
-  <ol><li>Isi formulir singkat ini.</li><li>WhatsApp terbuka dengan pesan yang sudah jadi. Tekan kirim.</li><li>Admin membalas dengan cara pembayaran.</li><li>Setelah membayar, Anda menerima tautan Zoom dan grup kelas.</li></ol>
+  <ol><li>Isi formulir singkat ini.</li><li>WhatsApp terbuka dengan pesan yang sudah jadi. Tekan kirim.</li><li>Admin membalas dengan jadwal, biaya, dan cara pembayaran.</li><li>Setelah membayar, Anda menerima tautan Zoom dan grup kelas.</li></ol>
   <p>Ingin langsung bertanya? <a id="langsung" data-wa="Halo Bisapreneur Academy, saya ingin bertanya.">Chat admin: 0813-8298-543</a></p></div>
  <form id="formulir">
   <label for="nama">Nama<input id="nama" autocomplete="name" placeholder="Nama Anda"></label>
@@ -255,28 +252,23 @@ details p{padding:0 0 18px}
 // Ganti nomor WhatsApp di sini (format 62..., tanpa tanda +). Nomor yang tampil di bagian "Tanya" diganti di HTML.
 const NOMOR='628138298543';
 
-// Ganti mulai, waktu, lama, dan biaya di setiap kelas saat membuka angkatan baru.
 const kelas=[
- {id:'pemula',mulai:'Sabtu, 16 Januari 2027',waktu:'Setiap Sabtu, 09.00–12.00 WIB',lama:'4 pertemuan, sampai 6 Februari',biaya:'Rp199.000',
-  nama:'Kelas Wirausaha Pemula',foto:'kelas-pemula',alt:'Peserta mempresentasikan usaha di depan layar',
+ {id:'pemula',nama:'Kelas Wirausaha Pemula',foto:'kelas-pemula',alt:'Peserta mempresentasikan usaha di depan layar',
   isi:'Untuk yang ingin memulai usaha dari nol: pelajar, mahasiswa, ibu rumah tangga, karyawan, dan siapa saja yang belum pernah berbisnis.',
   materi:['Menemukan ide usaha yang realistis','Memulai usaha dari nol','Berjualan online','Membuat konten promosi sederhana','Membangun rasa percaya diri','Mencari pelanggan pertama','Dasar membangun merek','Simulasi usaha'],
   dapat:'Modul digital, contoh materi promosi, grup konsultasi, dan sertifikat pelatihan.'},
- {id:'umkm',mulai:'Minggu, 17 Januari 2027',waktu:'Setiap Minggu, 09.00–12.00 WIB',lama:'4 pertemuan, sampai 7 Februari',biaya:'Rp349.000',
-  nama:'Kelas UMKM Naik Kelas',foto:'kelas-umkm',alt:'Pendamping melihat kain bersama pemilik usaha busana',
+ {id:'umkm',nama:'Kelas UMKM Naik Kelas',foto:'kelas-umkm',alt:'Pendamping melihat kain bersama pemilik usaha busana',
   isi:'Untuk usaha yang sudah berjalan: kuliner, busana, kerajinan, jasa, usaha rumahan, dan penjual di marketplace.',
   materi:['Merek dan identitas usaha','Cara meningkatkan penjualan','Marketplace dan TikTok Shop','Foto dan video produk dengan HP','Melayani pelanggan agar membeli lagi','Pembukuan sederhana','Promosi di media sosial','Mengelola usaha lebih rapi'],
   dapat:'Contoh pembukuan, ulasan merek usaha, grup konsultasi, dan sertifikat pelatihan.'},
- {id:'koperasi',mulai:'Sabtu, 3 April 2027',waktu:'Sabtu dan Minggu, 09.00–15.00 WIB',lama:'2 hari, sampai 4 April',biaya:'Rp600.000',
-  nama:'Akademi Koperasi Modern',foto:'kelas-koperasi',alt:'Empat orang di depan kantor Koperasi Kelurahan Merah Putih Kedaleman',
+ {id:'koperasi',nama:'Akademi Koperasi Modern',foto:'kelas-koperasi',alt:'Empat orang di depan kantor Koperasi Kelurahan Merah Putih Kedaleman',
   isi:'Untuk pengurus koperasi sekolah, desa, dan komunitas, serta BUMDes dan organisasi ekonomi masyarakat.',
   materi:['Mengelola koperasi masa kini','Membangun unit usaha','Memakai teknologi digital','Promosi koperasi','Mengembangkan usaha anggota','Administrasi dan manajemen','Mengajak anggota lebih aktif','Menjaga usaha koperasi berlanjut'],
   dapat:'Contoh administrasi koperasi, pendampingan, konsultasi unit usaha, dan sertifikat pelatihan.'},
- {id:'inkubator',mulai:'Sabtu, 10 April 2027',waktu:'Setiap Sabtu, 09.00–12.00 WIB',lama:'12 pertemuan, sampai 26 Juni',biaya:'Rp1.800.000',
-  nama:'Program Inkubator Bisnis',foto:'kelas-inkubator',alt:'Peserta belajar di ruang pelatihan inkubator bisnis',
+ {id:'pendampingan',nama:'Kelas Pendampingan Usaha',foto:'kelas-inkubator',alt:'Peserta belajar di ruang pelatihan',
   isi:'Untuk UMKM, usaha rintisan, wirausaha muda, dan alumni pelatihan yang ingin mengembangkan usahanya.',
   materi:['Bimbingan mentor secara intensif','Ulasan dan evaluasi usaha','Pengembangan merek dan produk','Jaringan dan peluang pasar','Pendampingan pengembangan usaha','Temu bisnis dan kerja sama','Strategi memperbesar usaha','Pendampingan promosi'],
-  dapat:'Bimbingan bisnis, komunitas usaha, pendampingan strategi, dan sertifikat program inkubasi.'}];
+  dapat:'Bimbingan bisnis, komunitas usaha, pendampingan strategi, dan sertifikat program.'}];
 
 const alumni=[
  ['tria','Tria Wahyuni','Warung Jajan Q&Q','Usaha rumahan yang kini bekerja sama dengan Koperasi Al Hanif.'],
@@ -331,14 +323,14 @@ const galeri=[
  ['bnn','Pelatihan kewirausahaan bersama BNN Provinsi Banten, Maret 2026']];
 
 const $=s=>document.querySelector(s), e=t=>t.replace(/&/g,'&amp;');
-$('#daftar').innerHTML=kelas.map(k=>`<article class="kelas" id="${k.id}"><img src="foto/${k.foto}.jpg" alt="${k.alt}" loading="lazy"><div><h3>${k.nama}</h3><p>${k.isi}</p><dl><div><dt>Mulai</dt><dd>${k.mulai}</dd></div><div><dt>Waktu</dt><dd>${k.waktu}</dd></div><div><dt>Lama</dt><dd>${k.lama}</dd></div><div><dt>Biaya per orang</dt><dd class="rp">${k.biaya}</dd></div></dl><div><h4>${k.id=='inkubator'?'Yang dilakukan':'Yang dipelajari'}</h4><ul>${k.materi.map(m=>`<li>${m}</li>`).join('')}</ul></div><div><h4>Yang didapat</h4><p>${k.dapat}</p></div><a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang ${k.nama}."><svg><use href="#w"/></svg>Tanya kelas ini</a></div></article>`).join('');
+$('#daftar').innerHTML=kelas.map(k=>`<article class="kelas" id="${k.id}"><img src="foto/${k.foto}.jpg" alt="${k.alt}" loading="lazy"><div><h3>${k.nama}</h3><p>${k.isi}</p><div><h4>${k.id=='pendampingan'?'Yang dilakukan':'Yang dipelajari'}</h4><ul>${k.materi.map(m=>`<li>${m}</li>`).join('')}</ul></div><div><h4>Yang didapat</h4><p>${k.dapat}</p></div><a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin tanya jadwal dan biaya ${k.nama}."><svg><use href="#w"/></svg>Tanya jadwal dan biaya</a></div></article>`).join('');
 $('#orang').innerHTML=alumni.map(a=>`<article><img src="foto/a-${a[0]}.jpg" alt="Foto ${a[1]}" loading="lazy"><h3>${a[1]}</h3><b>${e(a[2])}</b><p>${a[3]}</p></article>`).join('');
 $('#foto').innerHTML=galeri.map((g,i)=>`<button data-i="${i}"${g[2]?' class="big"':''}><img src="foto/g-${g[0]}.jpg" alt="" loading="lazy"><span>${g[1]}</span></button>`).join('');
 $('#guru').innerHTML=mentor.map(m=>`<article><img src="foto/m-${m[0]}.jpg" alt="Foto ${m[1]}" loading="lazy"><div><h3>${m[1]}</h3><p>${e(m[2])}</p></div></article>`).join('');
 $('#video').innerHTML=video.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">${v[1]}</a></li>`).join('');
 $('#pilihan').insertAdjacentHTML('beforeend',kelas.map(k=>`<option>${k.nama}</option>`).join(''));
 const isi=i=>$(i).value.trim(), kirim=$('#kirim');
-const susun=()=>{const k=isi('#pilihan');kirim.dataset.wa=['Halo Bisapreneur Academy, saya ingin mendaftar.',isi('#nama')&&'Nama: '+isi('#nama'),isi('#kota')&&'Kota: '+isi('#kota'),'Kelas: '+(k||'belum tahu, mohon dibantu memilih'),'Usaha saat ini: '+(isi('#usaha')||'belum ada'),'Mohon info cara pembayarannya.'].filter(Boolean).join('\n');kirim.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(kirim.dataset.wa)}`};
+const susun=()=>{const k=isi('#pilihan');kirim.dataset.wa=['Halo Bisapreneur Academy, saya ingin mendaftar.',isi('#nama')&&'Nama: '+isi('#nama'),isi('#kota')&&'Kota: '+isi('#kota'),'Kelas: '+(k||'belum tahu, mohon dibantu memilih'),'Usaha saat ini: '+(isi('#usaha')||'belum ada'),'Mohon info jadwal dan biayanya.'].filter(Boolean).join('\n');kirim.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(kirim.dataset.wa)}`};
 susun();$('#formulir').addEventListener('input',susun);$('#formulir').addEventListener('submit',v=>{v.preventDefault();kirim.focus()});
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(a.dataset.wa)}`;a.target='_blank';a.rel='noopener'});
 

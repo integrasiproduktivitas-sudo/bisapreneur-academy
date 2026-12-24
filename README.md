@@ -11,5 +11,5 @@ Website satu halaman untuk Bisapreneur Academy: https://bisapreneur.linkproducti
 Semua data ada di bagian `<script>` dalam `index.html`:
 
 - `NOMOR`: nomor WhatsApp. Nomor yang tampil di bagian "Cara mendaftar" diganti langsung di HTML.
-- `kelas`: nama, jadwal (`mulai`, `waktu`, `lama`), `biaya`, dan materi.
+- `kelas`: nama, isi, dan materi.
 - `mentor`, `alumni`, `galeri`, `video`: daftar yang tampil di halaman.
