@@ -86,8 +86,12 @@ blockquote p{font-size:19px}
 .foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
 .foto .big{grid-column:span 2;grid-row:span 2}
 .foto .big img{flex:1;aspect-ratio:auto;min-height:0;height:0}
-@media(min-width:1001px){.foto button:nth-last-child(-n+2){grid-column:span 2}.foto button:nth-last-child(-n+2) img{aspect-ratio:2/1;object-position:50% 75%}}
+@media(min-width:1001px){#foto button:nth-last-child(-n+2){grid-column:span 2}#foto button:nth-last-child(-n+2) img{aspect-ratio:2/1;object-position:50% 75%}}
 .foto span{font-size:15px;line-height:1.4}
+.galeri h3{margin:0 0 6px;font-size:24px}
+.galeri .ket{margin:0 0 20px}
+.foto.rata{margin-bottom:48px}
+.foto.rata+h3{margin-bottom:20px}
 dialog{border:0;padding:0;margin:auto;background:#fff;color:var(--ink);border-radius:14px;max-width:min(94vw,1200px);overflow:hidden}
 dialog::backdrop{background:#011f1eee}
 dialog img{max-height:74vh;max-width:100%;margin:auto}
@@ -224,6 +228,10 @@ details p{padding:0 0 18px}
 
 <section class="galeri" id="galeri">
  <div class="head"><h2>Galeri kegiatan</h2><p>Foto pelatihan dan pendampingan bersama Link Productive. Ketuk foto untuk memperbesar.</p></div>
+ <h3>Proses membangun usaha</h3>
+ <p class="ket">Dari belajar, praktik, sampai produknya siap difoto. Semua dari inkubator bisnis Kota Serang, 2026.</p>
+ <div class="foto rata" id="proses"></div>
+ <h3>Kegiatan lainnya</h3>
  <div class="foto" id="foto"></div>
 </section>
 
@@ -340,6 +348,15 @@ const video=[
  ['PpHRT2qmALs','Gagal di Awal: Kesalahan Kecil yang Sering Menghentikan Startup Baru'],
  ['CGiI041LEIo','Bisnis Kopi Bukan Cuma Ngopi: Cara Bangun Profit Berkelanjutan']];
 
+const proses=[
+ ['p-belajar','Belajar cara membuat roti sebelum praktik'],
+ ['p-adonan','Menyiapkan adonan bersama'],
+ ['p-bentuk','Mengolah dan membentuk adonan'],
+ ['p-oven','Memanggang roti di oven'],
+ ['p-produk','Foto produk roti hasil praktik'],
+ ['p-hasil','Peserta dengan roti hasil praktik'],
+ ['p-barber','Praktik potong rambut untuk usaha barber'],
+ ['p-rias','Praktik rias wajah untuk usaha makeup']];
 const galeri=[
  ['kwt','Pelatihan pemasaran produk hidroponik, Kelompok Wanita Tani Wahid Sapa, Agustus 2025',1],
  ['serang','Inkubator Bisnis 1 Keluarga 1 Wirausaha, Kota Serang, 2026'],
@@ -358,7 +375,9 @@ const $=s=>document.querySelector(s), e=t=>t.replace(/&/g,'&amp;');
 $('#daftar').innerHTML=kelas.map(k=>`<article class="kelas" id="${k.id}"><img src="foto/${k.foto}.jpg" alt="${k.alt}" loading="lazy"><div><h3>${k.nama}</h3><p>${k.isi}</p><div><h4>${k.id=='pendampingan'?'Yang dilakukan':'Yang dipelajari'}</h4><ul>${k.materi.map(m=>`<li>${m}</li>`).join('')}</ul></div><div><h4>Yang didapat</h4><p>${k.dapat}</p></div><a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin tanya jadwal dan biaya ${k.nama}."><svg><use href="#w"/></svg>Tanya jadwal dan biaya</a></div></article>`).join('');
 $('#orang').innerHTML=alumni.map(a=>`<article><img src="foto/a-${a[0]}.jpg" alt="Foto ${a[1]}" loading="lazy"><h3>${a[1]}</h3><b>${e(a[2])}</b><p>${a[3]}</p></article>`).join('');
 $('#binaan').innerHTML=binaan.map(b=>`<article><img src="foto/t-${b[0]}.jpg" alt="Foto ${b[1]}" loading="lazy"><h3>${b[1]}</h3><b>${e(b[2])}</b></article>`).join('');
-$('#foto').innerHTML=galeri.map((g,i)=>`<button data-i="${i}"${g[2]?' class="big"':''}><img src="foto/g-${g[0]}.jpg" alt="" loading="lazy"><span>${g[1]}</span></button>`).join('');
+const semua=[...proses,...galeri],kotak=(g,i)=>`<button data-i="${i}"${g[2]?' class="big"':''}><img src="foto/g-${g[0]}.jpg" alt="" loading="lazy"><span>${g[1]}</span></button>`;
+$('#proses').innerHTML=proses.map(kotak).join('');
+$('#foto').innerHTML=galeri.map((g,i)=>kotak(g,i+proses.length)).join('');
 $('#guru').innerHTML=mentor.map(m=>`<article><img src="foto/m-${m[0]}.jpg" alt="Foto ${m[1]}" loading="lazy"><div><h3>${m[1]}</h3><p>${e(m[2])}</p></div></article>`).join('');
 $('#video').innerHTML=video.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">${v[1]}</a></li>`).join('');
 $('#pilihan').insertAdjacentHTML('beforeend',kelas.map(k=>`<option>${k.nama}</option>`).join(''));
@@ -368,8 +387,8 @@ susun();$('#formulir').addEventListener('input',susun);$('#formulir').addEventLi
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(a.dataset.wa)}`;a.target='_blank';a.rel='noopener'});
 
 const d=$('#besar');let n=0;
-const buka=i=>{n=(i+galeri.length)%galeri.length;const g=galeri[n],m=d.querySelector('img');m.src=`foto/g-${g[0]}.jpg`;m.alt=g[1];d.querySelector('p').textContent=g[1];if(!d.open)d.showModal()};
-$('#foto').addEventListener('click',v=>{const b=v.target.closest('button');if(b)buka(+b.dataset.i)});
+const buka=i=>{n=(i+semua.length)%semua.length;const g=semua[n],m=d.querySelector('img');m.src=`foto/g-${g[0]}.jpg`;m.alt=g[1];d.querySelector('p').textContent=g[1];if(!d.open)d.showModal()};
+$('#galeri').addEventListener('click',v=>{const b=v.target.closest('button');if(b)buka(+b.dataset.i)});
 d.addEventListener('click',v=>{if(v.target===d)return d.close();const b=v.target.closest('button');if(b)+b.dataset.d?buka(n+ +b.dataset.d):d.close()});
 d.addEventListener('keydown',v=>{if(v.key=='ArrowRight')buka(n+1);if(v.key=='ArrowLeft')buka(n-1)});
 }
