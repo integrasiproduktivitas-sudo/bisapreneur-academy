@@ -12,4 +12,4 @@ Semua data ada di bagian `<script>` dalam `index.html`:
 
 - `NOMOR`: nomor WhatsApp. Nomor yang tampil di bagian "Cara mendaftar" diganti langsung di HTML.
 - `kelas`: nama, isi, dan materi.
-- `mentor`, `alumni`, `galeri`, `video`: daftar yang tampil di halaman.
+- `mentor`, `alumni`, `binaan`, `galeri`, `video`: daftar yang tampil di halaman.
