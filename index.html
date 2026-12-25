@@ -59,6 +59,24 @@ header .wa{min-height:44px;padding:8px 16px;font-size:15px}
 .kelas li{break-inside:avoid;padding:4px 0 4px 26px;position:relative;line-height:1.45;font-size:16px}
 .kelas li::before{content:"";position:absolute;left:4px;top:9px;width:6px;height:11px;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(42deg)}
 
+.peluang{padding-bottom:0}
+.peluang .isi{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(28px,5vw,72px);align-items:start}
+.grafik{margin:0;background:var(--mint);border-radius:16px;padding:clamp(20px,3vw,34px)}
+.grafik figcaption{font-weight:800;font-size:20px;line-height:1.3}
+.grafik ul{list-style:none;margin:22px 0 18px;padding:0;display:grid;gap:14px}
+.grafik li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:center;font-size:16px;line-height:1.25}
+.grafik li>span small{display:block;font-size:14px;color:var(--soft)}
+.grafik li>div{display:flex;align-items:center;gap:10px}
+.grafik i{display:block;height:24px;border-radius:0 4px 4px 0;background:var(--teal);width:calc((100% - 58px)*var(--n)/227);flex:none}
+.grafik .nanti i{background:repeating-linear-gradient(135deg,var(--teal) 0 3px,var(--mint) 3px 8px);border:2px solid var(--teal)}
+.grafik p,.sumber{font-size:15px;line-height:1.5;color:var(--soft)}
+.angka{margin:0;display:grid;gap:22px}
+.angka>div{border-top:2px solid var(--teal);padding-top:14px}
+.angka dt{font-weight:800;font-size:clamp(26px,2.6vw,34px);line-height:1.15;letter-spacing:-.02em}
+.angka dd{margin:4px 0 0}
+.peluang .ajak{display:grid;gap:18px;justify-items:start}
+@media(min-width:761px){.peluang .isi{grid-template-rows:auto 1fr}.angka{grid-column:2;grid-row:1/3}}
+
 .cara{background:var(--deep);color:#fff}
 .cara ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
 .cara li{background:var(--teal);border-radius:12px 12px 0 0;padding:16px;font-weight:800;font-size:18px;line-height:1.25}
@@ -147,7 +165,7 @@ details p{padding:0 0 18px}
  .cara ol{grid-template-columns:minmax(0,1fr);gap:8px}
  .cara li:nth-child(n){height:auto;border-radius:10px;padding:13px 16px}
  .cara li:nth-child(1){width:50%}.cara li:nth-child(2){width:60%}.cara li:nth-child(3){width:70%}.cara li:nth-child(4){width:80%}.cara li:nth-child(5){width:90%}
- .cara dl,.kata,.tanya,.jawab{grid-template-columns:minmax(0,1fr)}
+ .peluang .isi,.cara dl,.kata,.tanya,.jawab{grid-template-columns:minmax(0,1fr)}
  .alumni{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
  #binaan{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -186,6 +204,30 @@ details p{padding:0 0 18px}
  <a href="#koperasi">Mengurus koperasi dan ingin anggotanya lebih aktif.<b>Akademi Koperasi Modern</b></a>
  <a href="#pendampingan">Ingin mengembangkan usaha dengan pendampingan bertahap.<b>Kelas Pendampingan Usaha</b></a>
  <a href="#startup">Punya ide aplikasi atau produk digital dan ingin membuat startup.<b>Kelas Startup Teknologi</b></a>
+</section>
+
+<section class="peluang" id="peluang">
+ <div class="head"><h2>Peluang usaha di Indonesia sedang tumbuh</h2><p>Pasarnya besar, dan pembelinya makin terbiasa belanja dan membayar secara digital.</p></div>
+ <div class="isi">
+  <figure class="grafik">
+   <figcaption>Nilai ekonomi digital Indonesia diperkirakan hampir dua kali lipat pada 2030</figcaption>
+   <ul>
+    <li><span>2024</span><div><i style="--n:89"></i><b>89</b></div></li>
+    <li><span>2025</span><div><i style="--n:102"></i><b>102</b></div></li>
+    <li><span>2026</span><div><i style="--n:119"></i><b>119</b></div></li>
+    <li class="nanti"><span>2030<small>perkiraan</small></span><div><i style="--n:227"></i><b>227</b></div></li>
+   </ul>
+   <p>Nilai transaksi dalam miliar dolar AS. Sumber: <a href="https://services.google.com/fh/files/misc/indonesia_e_conomy_sea_2026_report.pdf" target="_blank" rel="noopener">Google, Temasek, dan Bain, <span style="white-space:nowrap">e-Conomy</span> SEA 2026</a>.</p>
+  </figure>
+  <dl class="angka">
+   <div><dt>235 juta orang</dt><dd>sudah memakai internet. Usaha kecil pun bisa dikenal sampai luar kota.</dd><dd class="sumber">Sumber: <a href="https://survei.apjii.or.id/" target="_blank" rel="noopener">APJII, 2026</a></dd></div>
+   <div><dt>70,6 juta orang</dt><dd>memakai QRIS, di 49,4 juta tempat usaha.</dd><dd class="sumber">Sumber: <a href="https://www.bi.go.id/id/publikasi/laporan/Pages/Laporan-Kebijakan-Moneter-Triwulan-III-2026.aspx" target="_blank" rel="noopener">Bank Indonesia, triwulan III 2026</a></dd></div>
+   <div><dt>3.195 startup</dt><dd>ada di Indonesia, terbanyak keenam di dunia.</dd><dd class="sumber">Sumber: <a href="https://startupindonesia.id/insight-center/peta-sebaran-startup-di-indonesia-per-provinsi" target="_blank" rel="noopener">Startup Ranking, Mei 2026</a></dd></div>
+   <div><dt>3,3% menuju 3,6%</dt><dd>Rasio wirausaha Indonesia naik menjadi 3,3% pada 2026. Pemerintah menargetkan 3,6% pada 2029.</dd><dd class="sumber">Sumber: <a href="https://www.cnbcindonesia.com/entrepreneur/20261128153140-25-789327/rasio-kewirausahaan-indonesia-capai-33-target-tahun-2045-tembus-8" target="_blank" rel="noopener">Kementerian UMKM, dikutip CNBC Indonesia</a></dd></div>
+  </dl>
+ <div class="ajak"><p>Angka ini menunjukkan besarnya peluang, bukan jaminan berhasil. Usaha tetap perlu ide yang tepat, latihan, dan pendampingan.</p>
+ <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin mulai usaha atau startup. Kelas mana yang cocok untuk saya?"><svg><use href="#w"/></svg>Tanya kelas yang cocok</a></div>
+ </div>
 </section>
 
 <section id="kelas">
