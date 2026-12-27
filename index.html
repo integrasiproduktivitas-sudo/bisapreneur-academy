@@ -206,6 +206,9 @@ blockquote p{font-size:19px}
 .muda{grid-template-columns:repeat(3,minmax(0,1fr))}.muda blockquote>div{display:grid;gap:12px;align-content:start}.muda blockquote p{font-size:16px}
 .muda footer{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink)}.muda footer img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 8%;background:#cfe9e5}
 
+.logo{padding-top:0}.logo h3{font-size:24px;margin:0 0 6px}.logo ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:20px 16px}
+.logo h3+p{margin:0 0 20px}.logo li{position:relative;overflow:hidden;aspect-ratio:3/2}.logo li img{position:absolute;width:800%;max-width:none}
+.logo details,.logo details:last-child{border:0;margin:12px 0 44px}.logo details:last-child{margin-bottom:0}.logo summary{color:var(--teal);text-decoration:underline;text-underline-offset:4px}.logo details[open] span:first-child,.logo details:not([open]) span:last-child{display:none}
 .galeri{background:var(--mint)}
 .foto{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}
 .foto button{border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left;cursor:zoom-in;display:flex;flex-direction:column;gap:8px}
@@ -257,6 +260,8 @@ details p{padding:0 0 18px}
 .kaki b{display:block;margin-bottom:6px}
 .kaki a{display:block;padding:5px 0}
 
+@media(max-width:1000px){.logo ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.logo ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}}
 @media(max-width:1000px){
  .pilih{grid-template-columns:repeat(2,minmax(0,1fr))}
  .alumni{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -386,6 +391,11 @@ details p{padding:0 0 18px}
  </div>
 </section>
 
+<section class="logo" id="bergabung">
+ <div class="head"><h2>UMKM, startup, dan koperasi yang telah bergabung</h2><p>Mereka ikut pelatihan dan pendampingan di ekosistem Link Productive.</p></div>
+ <div id="logo"></div>
+</section>
+
 <section class="galeri" id="galeri">
  <div class="head"><h2>Galeri kegiatan</h2><p>Foto pelatihan dan pendampingan bersama Link Productive. Ketuk foto untuk memperbesar.</p></div>
  <h3>Proses membangun usaha</h3>
@@ -497,6 +507,18 @@ const binaan=[
  ['sulis','Sulistianingsih','Manajemen & pemasaran digital'],
  ['aulia','Aulia Syifa','Manajemen & pemasaran digital'],
  ['reifa','Reifa Azqiyah','Manajemen & pemasaran digital']];
+
+// Logo peserta: satu gambar berisi 8 kolom, nama sesuai urutan di gambar. Nama kosong = tidak ditampilkan.
+// depan = nomor urut (mulai 0) yang ditampilkan lebih dulu
+const deret=(a,b)=>Array.from({length:b-a},(_,i)=>a+i);
+const logo=[
+ ['UMKM dan startup','Kuliner, batik, kerajinan, jasa, dan teknologi.','logo-umkm',15,[11],'Omah Kreteg Anggana|Ananta Cake|Genduk e Rustam|Huboy|Yo Kitchen|Humaira Sweet Cake|Billais Caffe|Pawon Syali|Lin’s Cake and Catering|Pempek dan Tekwan Ayu Zela Lestari|Hasyyati Collection|Dalang.io|Candra Snack|Anadeva Batik|Angkasa Food||Batique Batik||Kuliner Naiyamie|Keranjang Janganan|Empingku|Merawang Farm|Al-Fatih Jogja|Atmia Karya|Rempeyek Mas Yani|Roma Handmade|Sadermo|Dapur Bunda Kaka||Trie Getuk|Gegawe Art|Raffi Laundry|Keniken Wedang Djawa|RA||Aa Bisya|Brownies Sekat Anyer|Rumah Produksi K’uppi|Cimonxerie86|Ochokaat|Teman Manis|Awal Putra Mandiri|Kayana Food|Zakhyra|Ummi Fattan|Yasmin Bakery and Cake|Kudapan Cic Alexa|Ar Rochma Gula Aren|Nasi Kebuli Pak Herman|PT Buana Service Jaya|Mie Ayam Hijau Ceker|Niengs Gabin|KWT Telang Tegalbuntu|Pawon Capcuzz|Sambal Cowet Ibu Yuli|DKin Laundry|Renggon|Deassgalery||Daffa Deffi|Warung Jajan Q&Q|Basreng Kriuuk Dapur Khanza|Fabrownies|Pizza Family|Siomay Hokkie Fani’s|KBM|GSC Berkah Laundry|Sri Catering|Pa Kar Rosella|Sarapan Pagi Rahayu Kitchen|Sujame|Dapur Seesuu|Neng Dijey|NieUmi Laundry|Dapur Hoki HQ|Hanif Catering|Mie Kita|Warung Teh Nisa|Dhevanik Bakery|Quinza|Amar Jaya Teknik||Dapur Mbok Jum|Dapoer Mae|Resep Nenek|Kedai Kak May|APC|Dapoer Emak|Best-Klin|Dapoer Mama Lyne|Dapoer Mamah Caca|Karya Majun|Aroma Catering|Sambel Pecel Madjo|Firzha Snack|PT Alvi Berkah Sentosa|Kedai Teh Nur|Damay Shop|KueQue|Alayka Products|Al-Mulk Collection|Kiaraqiana|PT Indri Nur Putri|Kindi Cake|Emping Ceplis MR|PT Momdi Karya Gemilang|Q-Kong|Batinos Pastry|La Tazha|2 Putra Azli|Rumah Ajaib|Zai Fashion|Oc.id|Chadel|Mak Epiih|Mangan-Mangan||Satria Craft|Jossindo Nusantara'],
+ ['Usaha binaan Kota Serang, 2026','Roti dan kue, barbershop, dan tata rias.','logo-serang',8,[...deret(0,8),...deret(20,28),...deret(30,38)],'Aleena Cake n Bakery|Bilbil’s Factory|D Bakery Cookies|Dira Bakery|Dysa Rasa|Ikoh’s Daily Kitchen|I’m Kitchen Bakery|Ki-Ki Ku-Kis|Luthe Bakery|Miftah Bakery|MyOvenly|Neng Eferest Bakery|Nice Cake|Pitarasa Bakery|Rabakery|RiD.Cake|Roti Meledog|Sapor Roll Bakery|Saujana Bakery|Savor & Bite|Barber 207|Cut Street Barbershop|Cutopia Barber|Beckham7 Barbershop|Atom Barbershop|Ins Cut Barbershop|Law Barbershop|Nyukur Barbershop|Yazid Barber Co.|Zah Haircuts|Aish Makeup|Aqeela Nahdi Makeup|Beaute ByAnisa|Beautyzee MUA|By.yune_makeup|Cici Septiani Makeup|Diah Ayu MUA Serang|Dimakeupinlia|DMRMakeupbyDiah|Fuzia Karine MUA|Hanii MakeUp|Indahf Makeup|Inday Makeup Artist|Inwai Beauty Makeup|Lestari|Lilismj Makeup|Make Up by Agies Dea|Make Up Ku by Lita|Makeup by Aisyah|Makeup by Fara|Makeup by Inas|Makeup By Rista Fadiya|Makeupp.byanissa|MDS Beauty|Ninda Nurliyani Makeup|Nongcinta|Rasya Make Up|Resavé Beauty Makeup Artist|Yeni Beauty|Yulia Make Up Artist'],
+ ['Koperasi','Koperasi kelurahan, karyawan, sekolah, dan pesantren.','logo-koperasi',7,[...deret(2,12),24,25],'Koperasi Kelurahan Merah Putih Jombang Wetan|Koperasi Kelurahan Merah Putih Kotasari|Koperasi Karyawan PT Sankyu Indonesia International|Koperasi Karyawan Krakatau Medika|Koperasi Karyawan Sejahtera PT Pundi Kencana|Koperasi Pro Patria SMK 17 Cilegon|Koperasi Karyawan Krakatau Sarana Infrastruktur dan Krakatau Sarana Properti|Koperasi Karyawan Krakatau Tirta Industri|Koperasi Karyawan Krakatau Steel|Koperasi Karyawan PLTU Suralaya Rusamas|Koperasi Berkah Taruna SMKN 4 Cilegon|Koperasi Pondok Pesantren Modern Al Hasyimiyah Ainal Mafar|Koperasi Kelurahan Merah Putih Tamanbaru|Koperasi Kelurahan Merah Putih Banjarnegara|Koperasi Kelurahan Merah Putih Sukmajaya|Koperasi Kelurahan Merah Putih Kebondalem|Koperasi Kelurahan Merah Putih Kepuh|Koperasi Kelurahan Merah Putih Gunungsugih|Koperasi Kelurahan Merah Putih Bagendung|Koperasi Kelurahan Merah Putih Bendungan|Koperasi Kelurahan Merah Putih Ramanuju|Koperasi Kelurahan Merah Putih Bulakan|Koperasi Kelurahan Merah Putih Pabean|Koperasi Kelurahan Merah Putih Cikerai|Koperasi Guru dan Pegawai SMP Madinatul Hadid Al-Hikmah|Koperasi Karyawan PLTU Banten 1 Suralaya Jaya Bersama|Koperasi Kelurahan Merah Putih Rawa Arum|Koperasi Kelurahan Merah Putih Tegal Bunder|Koperasi Kelurahan Merah Putih Kotabumi|Koperasi Kelurahan Merah Putih Cibeber|Koperasi Kelurahan Merah Putih Lebak Gede|Koperasi Kelurahan Merah Putih Masigit|Koperasi Kelurahan Merah Putih Ciwedus|Koperasi Kelurahan Merah Putih Citangkil|Koperasi Kelurahan Merah Putih Lebakdenok|Koperasi Kelurahan Merah Putih Deringo|Koperasi Kelurahan Merah Putih Warnasari|Koperasi Kelurahan Merah Putih Tegalratu|Koperasi Kelurahan Merah Putih Kubangsari|Koperasi Kelurahan Merah Putih Randakari|Koperasi Kelurahan Merah Putih Kalitimbang|Koperasi Kelurahan Merah Putih Karangasem Cibeber|Koperasi Kelurahan Merah Putih Kebonsari|Koperasi Kelurahan Merah Putih Purwakarta|Koperasi Kelurahan Merah Putih Samangraya|Koperasi Kelurahan Merah Putih Kedaleman|Koperasi Kelurahan Merah Putih Mekarsari|Koperasi Kelurahan Merah Putih Panggung Rawi|Koperasi Kelurahan Merah Putih Ketileng|Koperasi Kelurahan Merah Putih Gerogol|Koperasi Kelurahan Merah Putih Suralaya|Koperasi Kelurahan Merah Putih Ciwaduk|Koperasi Kelurahan Merah Putih Tamansari']];
+document.querySelector('#logo').innerHTML=logo.map(([j,k,f,b,depan,n])=>{
+ const s=n.split('|'),u=[...new Set([...depan,...s.keys()])].filter(i=>s[i]);
+ const d=a=>`<ul>${a.map(i=>`<li><img src="foto/${f}.webp" alt="${s[i]}" title="${s[i]}" loading="lazy" style="height:${b}00%;left:-${i%8}00%;top:-${i>>3}00%"></li>`).join('')}</ul>`;
+ return `<h3>${j}</h3><p>${k}</p>${d(u.slice(0,24))}<details><summary><span>Lihat ${u.length-24} logo lainnya</span><span>Tutup</span></summary>${d(u.slice(24))}</details>`}).join('');
 
 const mentor=[
  ['gerry','Gerry Anugrah Dwiputra','Founder & CEO Link Productive'],
