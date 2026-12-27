@@ -11,7 +11,101 @@
 <meta property="og:url" content="https://bisapreneur.linkproductive.com/">
 <meta property="og:image" content="https://bisapreneur.linkproductive.com/thumb.jpg">
 <link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="canonical" href="https://bisapreneur.linkproductive.com/">
 <link rel="icon" href="foto/logo.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "EducationalOrganization",
+   "@id": "https://bisapreneur.linkproductive.com/#lembaga",
+   "name": "Bisapreneur Academy",
+   "url": "https://bisapreneur.linkproductive.com/",
+   "logo": "https://bisapreneur.linkproductive.com/foto/logo.png",
+   "image": "https://bisapreneur.linkproductive.com/thumb.jpg",
+   "description": "Sekolah bisnis untuk pemula, UMKM, koperasi, dan startup teknologi. Belajar sambil praktik, didampingi mentor.",
+   "telephone": "+628138298543",
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "BBS III Blok B3 No. 9, Kel. Ciwaduk, Kec. Cilegon",
+     "addressLocality": "Kota Cilegon",
+     "addressRegion": "Banten",
+     "addressCountry": "ID"
+    },
+    {
+     "@type": "PostalAddress",
+     "streetAddress": "Jl. Daradasih No. 28 A, Patangpuluhan",
+     "addressLocality": "Yogyakarta",
+     "addressRegion": "Daerah Istimewa Yogyakarta",
+     "addressCountry": "ID"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/bisapreneur.academy",
+    "https://www.tiktok.com/@bisapreneuracademy",
+    "https://www.youtube.com/channel/UCQXKnnzCR5Yf4paA5x05s7A"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Link Productive (PT Integrasi Produktivitas Indonesia)",
+    "url": "https://www.linkproductive.com"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Kelas Wirausaha Pemula",
+   "description": "Untuk yang ingin memulai usaha dari nol: pelajar, mahasiswa, ibu rumah tangga, karyawan, dan siapa saja yang belum pernah berbisnis.",
+   "url": "https://bisapreneur.linkproductive.com/#pemula",
+   "inLanguage": "id",
+   "provider": {
+    "@id": "https://bisapreneur.linkproductive.com/#lembaga"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Kelas UMKM Naik Kelas",
+   "description": "Untuk usaha yang sudah berjalan: kuliner, busana, kerajinan, jasa, usaha rumahan, dan penjual di marketplace.",
+   "url": "https://bisapreneur.linkproductive.com/#umkm",
+   "inLanguage": "id",
+   "provider": {
+    "@id": "https://bisapreneur.linkproductive.com/#lembaga"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Akademi Koperasi Modern",
+   "description": "Untuk pengurus koperasi sekolah, desa, dan komunitas, serta BUMDes dan organisasi ekonomi masyarakat.",
+   "url": "https://bisapreneur.linkproductive.com/#koperasi",
+   "inLanguage": "id",
+   "provider": {
+    "@id": "https://bisapreneur.linkproductive.com/#lembaga"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Kelas Pendampingan Usaha",
+   "description": "Untuk UMKM, usaha rintisan, wirausaha muda, dan alumni pelatihan yang ingin mengembangkan usahanya.",
+   "url": "https://bisapreneur.linkproductive.com/#pendampingan",
+   "inLanguage": "id",
+   "provider": {
+    "@id": "https://bisapreneur.linkproductive.com/#lembaga"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Kelas Startup Teknologi",
+   "description": "Untuk yang ingin membuat startup teknologi baru, seperti aplikasi, website, atau layanan digital. Boleh mulai dari ide.",
+   "url": "https://bisapreneur.linkproductive.com/#startup",
+   "inLanguage": "id",
+   "provider": {
+    "@id": "https://bisapreneur.linkproductive.com/#lembaga"
+   }
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--teal:#006b68;--deep:#024644;--mint:#e2f4f1;--orange:#ff9a2e;--ink:#10302f;--soft:#456260;--pad:max(5vw,16px,calc((100vw - 1240px)/2))}
@@ -139,6 +233,9 @@ form small{font-size:14px;line-height:1.45;color:var(--soft)}
 details{border-top:1px solid #cfe2df}details:last-child{border-bottom:1px solid #cfe2df}
 summary{padding:16px 0;font-weight:800;font-size:18px;line-height:1.35;cursor:pointer}summary::marker{color:var(--teal)}
 details p{padding:0 0 18px}
+.muda details{border:0}.muda summary{padding:8px 0;font-size:16px;color:var(--teal);text-decoration:underline;text-underline-offset:4px}.muda details>div{display:grid;gap:12px;padding-top:6px}.muda details p{padding:0}
+.muda:has(details[open]){align-items:start}
+.muda details[open] span:first-child,.muda details:not([open]) span:last-child{display:none}
 #video{list-style:none;margin:16px 0 0;padding:0}#video a{display:block;padding:14px 0;border-top:1px solid #cfe2df;font-weight:600;line-height:1.4}
 
 .kaki{padding:48px var(--pad) 56px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;font-size:16px}
@@ -171,7 +268,7 @@ details p{padding:0 0 18px}
 }
 @media(max-width:600px){
  #guru{gap:24px 14px}#guru article{grid-template-columns:minmax(0,1fr);align-content:start;gap:8px}#guru img{width:100%;height:auto;aspect-ratio:1/1.05}
- nav a{padding:10px 3px;font-size:15px}
+ nav a{padding:10px 3px;font-size:15px}nav a[href="#beranda"]{display:none}
 }
 @media(max-width:480px){.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -182,7 +279,7 @@ details p{padding:0 0 18px}
 
 <header>
  <a href="#beranda"><img src="foto/logo.png" alt="Bisapreneur Academy"></a>
- <nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#kelas">Kelas</a><a href="#mentor">Mentor</a><a href="#alumni">Alumni</a><a href="#galeri">Galeri</a></nav>
+ <nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#peluang">Peluang</a><a href="#kelas">Kelas</a><a href="#mentor">Mentor</a><a href="#alumni">Alumni</a><a href="#galeri">Galeri</a></nav>
  <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang kelas."><svg><use href="#w"/></svg>Tanya WhatsApp</a>
 </header>
 
@@ -257,9 +354,9 @@ details p{padding:0 0 18px}
  <div class="tim" id="tim"><h3>Anak muda binaan</h3><p>Mereka belajar usaha, promosi, dan teknologi bersama Bisapreneur Academy dan Link Productive.</p><div class="alumni" id="binaan"></div></div>
  <div class="kata muda" id="kata-muda">
   <h3>Kata peserta Bisapreneur Academy</h3>
-  <blockquote><div><p>“Nama saya Kevin Arkan Efendi, dan saya mengikuti pelatihan di Bisapreneur Academy dan di sini saya mendapatkan pengalaman yang sangat berharga. Selama pelatihan, kami benar-benar diberikan real project, jadi tidak hanya belajar teori saja, tapi juga langsung praktik seperti di dunia kerja.</p><p>Selain itu, saya juga difasilitasi untuk mengikuti beberapa lomba, dan bersyukur bisa meraih Juara 2 Lomba Inovasi tingkat Kota Cilegon tahun 2026. Pengalaman ini tentu sangat berarti bagi saya.</p><p>Banyak project lain yang juga saya kerjakan selama pelatihan, dan semuanya bisa menjadi portofolio penting untuk karier saya ke depan. Saat ini saya terus berusaha konsisten menyelesaikan project yang diberikan hingga lulus SMK.</p><p>Terima kasih Bisapreneur Academy atas pengalaman nyata yang sudah diberikan, serta peningkatan kemampuan saya, baik hard skill maupun soft skill.”</p></div><footer><img src="foto/t-kevin.jpg" alt="" loading="lazy">Kevin Arkan Efendi</footer></blockquote>
-  <blockquote><div><p>“Tempat terbaik untuk upgrade diri! Di Bisapreneur Academy, saya berkesempatan menang Juara 2 Lomba Inovasi se-Kota Cilegon 2026 berkat fasilitas dan bimbingannya.</p><p>Banyaknya real project yang diberikan sangat membantu saya membangun portofolio karier sejak bangku SMK. Benar-benar memberikan pengalaman nyata untuk perkembangan hard skill maupun soft skill. Sukses terus Bisapreneur Academy!”</p></div><footer><img src="foto/t-dzaka.jpg" alt="" loading="lazy">Dzaka Arya Putera</footer></blockquote>
-  <blockquote><div><p>“Saya Muhammad Ridwan, mengikuti pelatihan di Bisapreneur Academy dan ini jadi pengalaman yang paling berkesan selama sekolah.</p><p>Yang saya rasakan di sini berbeda dari cerita teman-teman di tempat lain. Saya langsung diberikan real project yang nyata, sekaligus difasilitasi ikut lomba hingga berhasil meraih juara di 2 kompetisi inovasi tingkat Kota Cilegon tahun 2026.</p><p>Hasil kerja selama pelatihan bisa saya jadikan portofolio yang konkret, dan sampai sekarang saya masih terus konsisten mengerjakan project yang diberikan meskipun sudah mendekati kenaikan kelas SMK.</p><p>Terima kasih Bisapreneur Academy atas bimbingannya. Pengalaman di sini benar-benar meningkatkan hard skill maupun soft skill saya secara menyeluruh.”</p></div><footer><img src="foto/t-ridwan.jpg" alt="" loading="lazy">Muhammad Ridwan</footer></blockquote>
+  <blockquote><div><p>“Nama saya Kevin Arkan Efendi, dan saya mengikuti pelatihan di Bisapreneur Academy dan di sini saya mendapatkan pengalaman yang sangat berharga. Selama pelatihan, kami benar-benar diberikan real project, jadi tidak hanya belajar teori saja, tapi juga langsung praktik seperti di dunia kerja.</p><details><summary><span>Baca selengkapnya</span><span>Tutup</span></summary><div><p>Selain itu, saya juga difasilitasi untuk mengikuti beberapa lomba, dan bersyukur bisa meraih Juara 2 Lomba Inovasi tingkat Kota Cilegon tahun 2026. Pengalaman ini tentu sangat berarti bagi saya.</p><p>Banyak project lain yang juga saya kerjakan selama pelatihan, dan semuanya bisa menjadi portofolio penting untuk karier saya ke depan. Saat ini saya terus berusaha konsisten menyelesaikan project yang diberikan hingga lulus SMK.</p><p>Terima kasih Bisapreneur Academy atas pengalaman nyata yang sudah diberikan, serta peningkatan kemampuan saya, baik hard skill maupun soft skill.”</p></div></details></div><footer><img src="foto/t-kevin.jpg" alt="" loading="lazy">Kevin Arkan Efendi</footer></blockquote>
+  <blockquote><div><p>“Tempat terbaik untuk upgrade diri! Di Bisapreneur Academy, saya berkesempatan menang Juara 2 Lomba Inovasi se-Kota Cilegon 2026 berkat fasilitas dan bimbingannya.</p><details><summary><span>Baca selengkapnya</span><span>Tutup</span></summary><div><p>Banyaknya real project yang diberikan sangat membantu saya membangun portofolio karier sejak bangku SMK. Benar-benar memberikan pengalaman nyata untuk perkembangan hard skill maupun soft skill. Sukses terus Bisapreneur Academy!”</p></div></details></div><footer><img src="foto/t-dzaka.jpg" alt="" loading="lazy">Dzaka Arya Putera</footer></blockquote>
+  <blockquote><div><p>“Saya Muhammad Ridwan, mengikuti pelatihan di Bisapreneur Academy dan ini jadi pengalaman yang paling berkesan selama sekolah.</p><details><summary><span>Baca selengkapnya</span><span>Tutup</span></summary><div><p>Yang saya rasakan di sini berbeda dari cerita teman-teman di tempat lain. Saya langsung diberikan real project yang nyata, sekaligus difasilitasi ikut lomba hingga berhasil meraih juara di 2 kompetisi inovasi tingkat Kota Cilegon tahun 2026.</p><p>Hasil kerja selama pelatihan bisa saya jadikan portofolio yang konkret, dan sampai sekarang saya masih terus konsisten mengerjakan project yang diberikan meskipun sudah mendekati kenaikan kelas SMK.</p><p>Terima kasih Bisapreneur Academy atas bimbingannya. Pengalaman di sini benar-benar meningkatkan hard skill maupun soft skill saya secara menyeluruh.”</p></div></details></div><footer><img src="foto/t-ridwan.jpg" alt="" loading="lazy">Muhammad Ridwan</footer></blockquote>
  </div>
  <div class="kata">
   <h3>Kata peserta program pendampingan Link Productive, Januari–Juni 2024</h3>
@@ -280,6 +377,8 @@ details p{padding:0 0 18px}
 <section class="jawab" id="tanya-jawab">
  <div><h2>Sering ditanyakan</h2>
   <details open><summary>Saya belum pernah punya usaha. Boleh ikut?</summary><p>Boleh. Kelas Wirausaha Pemula memang dibuat untuk yang mulai dari nol dan belum punya pengalaman bisnis.</p></details>
+  <details><summary>Kelas mana yang cocok untuk saya?</summary><p>Belum punya usaha: <a href="#pemula">Wirausaha Pemula</a>. Sudah berjualan: <a href="#umkm">UMKM Naik Kelas</a>. Mengurus koperasi atau BUMDes: <a href="#koperasi">Akademi Koperasi Modern</a>. Ingin didampingi bertahap: <a href="#pendampingan">Pendampingan Usaha</a>. Ingin membuat aplikasi atau layanan digital: <a href="#startup">Startup Teknologi</a>. Masih bingung? Tanya admin, konsultasi awal gratis.</p></details>
+  <details><summary>Boleh ikut kalau baru punya ide?</summary><p>Boleh. Kelas Startup Teknologi bisa dimulai dari ide aplikasi atau produk digital. Kalau idenya usaha biasa, seperti makanan atau jasa, pilih Kelas Wirausaha Pemula.</p></details>
   <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Tanya admin lewat WhatsApp untuk jadwal dan biaya terbaru. Konsultasi awal gratis.</p></details>
   <details><summary>Belajarnya tatap muka atau online?</summary><p>Tatap muka. Jika dibutuhkan, kelas bisa dilakukan lewat Zoom. Tanya admin untuk tempat belajarnya.</p></details>
   <details><summary>Apakah dapat sertifikat?</summary><p>Ya, untuk Kelas Pemula, UMKM, Akademi Koperasi, dan Pendampingan Usaha. Untuk Kelas Startup Teknologi, tanya admin.</p></details>
