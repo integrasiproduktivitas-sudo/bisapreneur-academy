@@ -171,6 +171,20 @@ header .wa{min-height:44px;padding:8px 16px;font-size:15px}
 .peluang .ajak{display:grid;gap:18px;justify-items:start}
 @media(min-width:761px){.peluang .isi{grid-template-rows:auto 1fr}.angka{grid-column:2;grid-row:1/3}}
 
+.gratis{background:var(--mint);margin-top:clamp(56px,7vw,100px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,6vw,88px);align-items:start}
+.gratis .head{margin:0;justify-items:start}
+.gratis h3{margin-bottom:10px}
+.gratis ul{list-style:none;margin:0;padding:0}
+.gratis li{position:relative;padding:12px 0 12px 34px;border-top:1px solid #b5d9d4;line-height:1.45}
+.gratis li::before{content:"";position:absolute;left:6px;top:15px;width:7px;height:13px;border:solid var(--teal);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.gratis ul+p{margin-top:12px;font-size:15px;color:var(--soft)}
+.hero .coba{color:#fff;font-weight:800;padding:8px 0}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+legend{font-weight:600;font-size:16px;padding:0;margin-bottom:6px}
+fieldset label{display:flex;align-items:center;gap:10px;min-height:50px;padding:10px 14px;border:1px solid #7fa5a1;border-radius:10px;line-height:1.25;cursor:pointer}
+fieldset label:has(:checked){border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);background:var(--mint)}
+fieldset input{width:20px;height:20px;min-height:0;flex:none;margin:0;accent-color:var(--teal)}
+
 .cara{background:var(--deep);color:#fff}
 .cara ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
 .cara li{background:var(--teal);border-radius:12px 12px 0 0;padding:16px;font-weight:800;font-size:18px;line-height:1.25}
@@ -262,7 +276,7 @@ details p{padding:0 0 18px}
  .cara ol{grid-template-columns:minmax(0,1fr);gap:8px}
  .cara li:nth-child(n){height:auto;border-radius:10px;padding:13px 16px}
  .cara li:nth-child(1){width:50%}.cara li:nth-child(2){width:60%}.cara li:nth-child(3){width:70%}.cara li:nth-child(4){width:80%}.cara li:nth-child(5){width:90%}
- .peluang .isi,.cara dl,.kata,.tanya,.jawab{grid-template-columns:minmax(0,1fr)}
+ .peluang .isi,.gratis,.cara dl,.kata,.tanya,.jawab{grid-template-columns:minmax(0,1fr)}
  .alumni{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}
  #binaan{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -270,7 +284,7 @@ details p{padding:0 0 18px}
  #guru{gap:24px 14px}#guru article{grid-template-columns:minmax(0,1fr);align-content:start;gap:8px}#guru img{width:100%;height:auto;aspect-ratio:1/1.05}
  nav a{padding:10px 3px;font-size:15px}nav a[href="#beranda"]{display:none}
 }
-@media(max-width:480px){.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
+@media(max-width:480px){fieldset{grid-template-columns:minmax(0,1fr)}.kelas ul{columns:1}.pilih,.kaki{grid-template-columns:minmax(0,1fr)}.foto{gap:18px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -289,6 +303,7 @@ details p{padding:0 0 18px}
   <h1>Belajar usaha sambil praktik, didampingi mentor</h1>
   <p>Bisapreneur Academy adalah sekolah bisnis untuk pemula, pelaku UMKM, pengurus koperasi, dan calon pendiri startup teknologi.</p>
   <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin bertanya tentang kelas."><svg><use href="#w"/></svg>Tanya lewat WhatsApp</a>
+  <a class="coba" href="#gratis">Coba kelas gratis dulu</a>
   <small>Bagian dari Link Productive</small>
  </div>
  <img src="foto/hero.jpg" alt="Dua peserta pelatihan memotret sayuran dengan ponsel dan lampu cincin">
@@ -325,6 +340,12 @@ details p{padding:0 0 18px}
  <div class="ajak"><p>Angka ini menunjukkan besarnya peluang, bukan jaminan berhasil. Usaha tetap perlu ide yang tepat, latihan, dan pendampingan.</p>
  <a class="wa" data-wa="Halo Bisapreneur Academy, saya ingin mulai usaha atau startup. Kelas mana yang cocok untuk saya?"><svg><use href="#w"/></svg>Tanya kelas yang cocok</a></div>
  </div>
+</section>
+
+<section class="gratis" id="gratis">
+ <div class="head"><h2>Coba kelas gratis dulu</h2><p>Belum yakin mau ikut kelas yang mana? Ikut satu pertemuan dulu tanpa biaya. Setelah itu, Anda bebas memutuskan mau lanjut atau tidak.</p>
+ <a class="wa" id="keformulir" href="#tanya">Daftar kelas gratis</a></div>
+ <div><h3>Yang Anda dapatkan</h3><ul id="dapat"></ul><p>Kelas gratis belum termasuk modul dan sertifikat.</p></div>
 </section>
 
 <section id="kelas">
@@ -379,20 +400,22 @@ details p{padding:0 0 18px}
   <details open><summary>Saya belum pernah punya usaha. Boleh ikut?</summary><p>Boleh. Kelas Wirausaha Pemula memang dibuat untuk yang mulai dari nol dan belum punya pengalaman bisnis.</p></details>
   <details><summary>Kelas mana yang cocok untuk saya?</summary><p>Belum punya usaha: <a href="#pemula">Wirausaha Pemula</a>. Sudah berjualan: <a href="#umkm">UMKM Naik Kelas</a>. Mengurus koperasi atau BUMDes: <a href="#koperasi">Akademi Koperasi Modern</a>. Ingin didampingi bertahap: <a href="#pendampingan">Pendampingan Usaha</a>. Ingin membuat aplikasi atau layanan digital: <a href="#startup">Startup Teknologi</a>. Masih bingung? Tanya admin, konsultasi awal gratis.</p></details>
   <details><summary>Boleh ikut kalau baru punya ide?</summary><p>Boleh. Kelas Startup Teknologi bisa dimulai dari ide aplikasi atau produk digital. Kalau idenya usaha biasa, seperti makanan atau jasa, pilih Kelas Wirausaha Pemula.</p></details>
-  <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Tanya admin lewat WhatsApp untuk jadwal dan biaya terbaru. Konsultasi awal gratis.</p></details>
+  <details><summary>Kelas gratis dapat apa saja?</summary><p>Satu pertemuan bersama mentor: pengenalan materi, latihan singkat, tanya jawab soal usaha Anda, dan saran kelas yang cocok. Belum termasuk modul dan sertifikat. Tidak wajib lanjut ke kelas berbayar.</p></details>
+  <details><summary>Berapa biayanya dan kapan mulainya?</summary><p>Tanya admin lewat WhatsApp untuk jadwal dan biaya terbaru. Konsultasi awal dan kelas percobaan gratis.</p></details>
   <details><summary>Belajarnya tatap muka atau online?</summary><p>Tatap muka. Jika dibutuhkan, kelas bisa dilakukan lewat Zoom. Tanya admin untuk tempat belajarnya.</p></details>
   <details><summary>Apakah dapat sertifikat?</summary><p>Ya, untuk Kelas Pemula, UMKM, Akademi Koperasi, dan Pendampingan Usaha. Untuk Kelas Startup Teknologi, tanya admin.</p></details>
   <details><summary>Apakah hanya belajar teori?</summary><p>Tidak. Peserta berlatih membuat usaha sederhana, promosi digital, dan menjual. Ada juga simulasi kerja dan magang bisnis.</p></details>
   <details><summary>Bisa bertanya di luar materi kelas?</summary><p>Bisa. Kelas Pemula dan UMKM punya grup konsultasi. Akademi Koperasi dan Kelas Pendampingan Usaha punya pendampingan.</p></details>
  </div>
- <div><h2>Belajar gratis dulu</h2><p>Video dari YouTube Link Productive.</p><ul id="video"></ul></div>
+ <div><h2>Video belajar gratis</h2><p>Video dari YouTube Link Productive.</p><ul id="video"></ul></div>
 </section>
 
 <section class="tanya" id="tanya">
  <div class="head"><h2>Cara mendaftar</h2>
-  <ol><li>Isi formulir singkat ini.</li><li>WhatsApp terbuka dengan pesan yang sudah jadi. Tekan kirim.</li><li>Admin membalas dengan jadwal, tempat, biaya, dan cara pembayaran.</li><li>Setelah membayar, Anda dimasukkan ke grup kelas.</li></ol>
+  <ol><li>Pilih coba kelas gratis atau langsung daftar, lalu isi formulirnya.</li><li>WhatsApp terbuka dengan pesan yang sudah jadi. Tekan kirim.</li><li>Admin membalas dengan jadwal dan tempat. Untuk kelas lengkap, admin juga mengirim biaya dan cara pembayaran.</li><li>Kalau kelas gratisnya cocok, lanjut ke kelas lengkap. Setelah membayar, Anda dimasukkan ke grup kelas.</li></ol>
   <p>Ingin langsung bertanya? <a id="langsung" data-wa="Halo Bisapreneur Academy, saya ingin bertanya.">Chat admin: 0813-8298-543</a></p></div>
  <form id="formulir">
+  <fieldset><legend>Saya ingin</legend><label for="mau-coba"><input type="radio" name="mau" id="mau-coba" checked>Coba kelas gratis</label><label for="mau-daftar"><input type="radio" name="mau" id="mau-daftar">Langsung daftar kelas</label></fieldset>
   <label for="nama">Nama<input id="nama" autocomplete="name" placeholder="Nama Anda"></label>
   <label for="kota">Kota<input id="kota" autocomplete="address-level2" placeholder="Kota tempat tinggal"></label>
   <label for="pilihan">Kelas<select id="pilihan"><option value="">Belum tahu, bantu pilihkan</option></select></label>
@@ -438,6 +461,14 @@ const kelas=[
   isi:'Untuk yang ingin membuat startup teknologi baru, seperti aplikasi, website, atau layanan digital. Boleh mulai dari ide.',
   materi:['Menemukan masalah yang layak diselesaikan','Menguji ide ke calon pengguna','Merancang produk digital','Membuat versi pertama produk','Menyusun model bisnis','Mencari pengguna pertama','Membangun tim','Presentasi ke calon mitra dan investor'],
   dapat:'Bimbingan mentor, termasuk pendiri startup dan praktisi teknologi.'}];
+
+// Isi kelas gratis. Daftar ini tampil di halaman dan ikut terkirim di pesan WhatsApp.
+const gratis=[
+ 'Satu pertemuan bersama mentor',
+ 'Pengenalan materi kelas yang Anda pilih',
+ 'Latihan singkat, bukan hanya teori',
+ 'Tanya jawab soal ide atau usaha Anda',
+ 'Saran kelas yang paling cocok'];
 
 const alumni=[
  ['tria','Tria Wahyuni','Warung Jajan Q&Q','Usaha rumahan yang kini bekerja sama dengan Koperasi Al Hanif.'],
@@ -521,7 +552,8 @@ $('#guru').innerHTML=mentor.map(m=>`<article><img src="foto/m-${m[0]}.jpg" alt="
 $('#video').innerHTML=video.map(v=>`<li><a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener">${v[1]}</a></li>`).join('');
 $('#pilihan').insertAdjacentHTML('beforeend',kelas.map(k=>`<option>${k.nama}</option>`).join(''));
 const isi=i=>$(i).value.trim(), kirim=$('#kirim');
-const susun=()=>{const k=isi('#pilihan');kirim.dataset.wa=['Halo Bisapreneur Academy, saya ingin mendaftar.',isi('#nama')&&'Nama: '+isi('#nama'),isi('#kota')&&'Kota: '+isi('#kota'),'Kelas: '+(k||'belum tahu, mohon dibantu memilih'),'Usaha saat ini: '+(isi('#usaha')||'belum ada'),'Mohon info jadwal dan biayanya.'].filter(Boolean).join('\n');kirim.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(kirim.dataset.wa)}`};
+const susun=()=>{const k=isi('#pilihan'),coba=$('#mau-coba').checked;kirim.dataset.wa=['Halo Bisapreneur Academy, saya ingin '+(coba?'coba kelas gratis.':'mendaftar kelas.'),isi('#nama')?'Nama: '+isi('#nama'):null,isi('#kota')?'Kota: '+isi('#kota'):null,(coba?'Kelas yang ingin dicoba: ':'Kelas: ')+(k||'belum tahu, mohon dibantu memilih'),'Usaha saat ini: '+(isi('#usaha')||'belum ada'),...(coba?['','Yang saya dapatkan di kelas gratis:',...gratis.map(g=>'- '+g.replace('Anda pilih','saya pilih').replace('usaha Anda','usaha saya')),'','Mohon info jadwal dan tempatnya.']:['Mohon info jadwal dan biayanya.'])].filter(x=>x!==null).join('\n');kirim.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(kirim.dataset.wa)}`};
+$('#dapat').innerHTML=gratis.map(g=>`<li>${g}</li>`).join('');$('#keformulir').addEventListener('click',()=>{$('#mau-coba').checked=true;susun()});
 susun();$('#formulir').addEventListener('input',susun);$('#formulir').addEventListener('submit',v=>{v.preventDefault();kirim.focus()});
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${NOMOR}?text=${encodeURIComponent(a.dataset.wa)}`;a.target='_blank';a.rel='noopener'});
 
